@@ -6,7 +6,7 @@
   const REFRESH_MS = 5 * 60 * 1000;
   // 每 30 分鐘抓一次；保留排程與發布延遲空間，超過 70 分鐘才提醒「可能延遲」
   const STALE_DATA_MIN = 70;
-  const APP_VERSION = '1.11.5'; // 改版時同步改 sw.js、version.json、index.html 的 ?v=
+  const APP_VERSION = '1.11.6'; // 改版時同步改 sw.js、version.json、index.html 的 ?v=
   const FLAG = {
     critical: { t: '電量危險', c: 'var(--crit)' },
     low: { t: '電量偏低', c: 'var(--low)' },
@@ -211,7 +211,7 @@
           const url = old || unknown || warning ? jamfUrlOf(d) : '';
           return `<div class="slot-cell"><button class="slot ${tier ? tier.cls : ''} status-${severity} ${old ? 'stale' : ''} ${unknown ? 'unknown' : ''} ${warning ? 'flag' : ''} ${secondary ? 'has-secondary' : ''}"
             style="--c:${color(d)};--p:${Math.max(0, Math.min(100, Number(d.battery) || 0))};--o:${d.flags.includes('night') || d.flags.includes('persist') ? 'var(--night)' : color(d)}" data-id="${esc(d.id)}" type="button" title="${esc(label)}" aria-label="${esc(label)}">
-            <span class="slot-top"><span class="n${slotNo(d).length > 3 ? ' n-long' : ''}" >${slotNo(d)}</span><span class="slot-state" aria-hidden="true">${secondary || (old || unknown ? '?' : warning ? '!' : '·')}</span></span>
+            <span class="slot-top"><span class="n${slotNo(d).length > 3 ? ' n-long' : ''}">${slotNo(d)}</span>${(secondary || old || unknown || warning || slotNo(d).length <= 3) ? `<span class="slot-state" aria-hidden="true">${secondary || (old || unknown ? '?' : warning ? '!' : '·')}</span>` : ''}</span>
             <span class="v">${unknown ? '—' : d.battery}<small>${unknown ? '' : '%'}</small></span>
             ${stateText ? `<span class="slot-status" aria-hidden="true">${stateText}</span>` : ''}
             <span class="pixel-meter" aria-hidden="true"><span class="pixel-meter-fill"></span></span>
