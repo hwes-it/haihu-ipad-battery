@@ -6,7 +6,7 @@
   const REFRESH_MS = 5 * 60 * 1000;
   // 每 30 分鐘抓一次；保留排程與發布延遲空間，超過 70 分鐘才提醒「可能延遲」
   const STALE_DATA_MIN = 70;
-  const APP_VERSION = '1.11.0'; // 改版時同步改 sw.js、version.json、index.html 的 ?v=
+  const APP_VERSION = '1.11.2'; // 改版時同步改 sw.js、version.json、index.html 的 ?v=
   const FLAG = {
     critical: { t: '電量危險', c: 'var(--crit)' },
     low: { t: '電量偏低', c: 'var(--low)' },
@@ -193,7 +193,7 @@
       const teachersOnly = list.every((d) => d.kind === 'teacher');
       const tint = cartTint(k);
       return `<div class="cart pixel-cart ${teachersOnly ? 'teacher-cart' : ''}" style="border:2px solid ${tint}55;border-top:8px solid ${tint};background:linear-gradient(${tint}1c,${tint}1c),#ffffff"><div class="cart-head pixel-cart-head"><div><span class="pixel-caption">充電車</span><h3 style="color:${tint}">${esc(k)}</h3></div>
-        <span class="sum">${list.length} 台${bad ? `・<b>${bad} 台要注意</b>` : (stale || unknown ? '' : '・正常')}${stale ? `・${stale} 台電量過期` : ''}${overdue ? `・<b class="sum-overdue">${overdue} 台逾 1 個月</b>` : ''}${unknown ? `・${unknown} 台電量未知` : ''}</span></div>
+        <button class="btn-ghost cart-line-btn" type="button" data-line-cart="${esc(k)}" title="複製${esc(k)}的 LINE 提醒文案">📋 本班 LINE 文案</button><span class="sum">${list.length} 台${bad ? `・<b>${bad} 台要注意</b>` : (stale || unknown ? '' : '・正常')}${stale ? `・${stale} 台電量過期` : ''}${overdue ? `・<b class="sum-overdue">${overdue} 台逾 1 個月</b>` : ''}${unknown ? `・${unknown} 台電量未知` : ''}</span></div>
         <div class="slots">${list.map((d) => {
           const old = d.flags.includes('stale');
           const unknown = d.battery == null;
@@ -417,7 +417,7 @@
       <p class="ps-foot">印出後電量仍會變動，以現場平板右上角的電量為準；修好的平板當晚充飽後，網頁上的標記會自動消失。</p>`;
   }
 
-  // ── 海湖國小加值功能：複製 LINE 提醒文案、晨會展示 ──────────
+  // ── 海湖國小加值功能：複製 LINE 提醒文案 ──────────
   function lineText() {
     const order = data.carts || [];
     const parts = [];
@@ -438,36 +438,36 @@
                  : '謝謝老師們幫忙。',
     ].join('\n');
   }
+  function classLineText(label) {
+    const list = data.devices.filter((d) => d.cartLabel === label)
+      .sort((a, b) => (a.slot ?? 999) - (b.slot ?? 999) || a.name.localeCompare(b.name));
+    const low = list.filter((d) => d.battery != null && d.battery <= 50 && !d.flags.includes('stale'));
+    const crit = low.filter((d) => d.battery <= 20);
+    const stale = list.filter((d) => d.flags.includes('stale'));
+    const whenFull = new Date(data.generatedAt).toLocaleString('zh-TW', { hour12: false });
+    const lines = [`【${label}】iPad 充電提醒（資料時間 ${whenFull}）`];
+    if (!low.length && !stale.length) {
+      lines.push(`目前 ${list.length} 台電量都正常，謝謝老師協助維護，繼續提醒學生用完放回充電車時插好充電線喔！`);
+    } else {
+      if (low.length) lines.push(`低電量（≤50%）共 ${low.length} 台${crit.length ? `，其中危急（≤20%）${crit.length} 台` : ''}：${low.map((d) => `${d.name} ${d.battery}%`).join('、')}`);
+      if (stale.length) lines.push(`失聯（超過 72 小時沒回報）共 ${stale.length} 台：${stale.map((d) => d.name).join('、')}，可能是沒插電或關機，再麻煩協助看看。`);
+      lines.push('再麻煩老師協助關心，提醒學生用完放回充電車時插好充電線，也請檢查充電線有沒有鬆脫，避免上課使用時沒電。謝謝老師幫忙！');
+    }
+    return lines.join('\n');
+  }
+  document.addEventListener('click', async (e) => {
+    const btn = e.target.closest('[data-line-cart]');
+    if (!btn) return;
+    if (!data) { toast('資料還在讀取，請稍候再試'); return; }
+    try { await navigator.clipboard.writeText(classLineText(btn.dataset.lineCart)); toast(`已複製${btn.dataset.lineCart}的 LINE 文案，貼到 LINE 即可`); }
+    catch { toast('複製失敗，請手動選取'); }
+  });
   $('#copyLineBtn').addEventListener('click', async () => {
     if (!data) { toast('資料還在讀取，請稍候再試'); return; }
     try { await navigator.clipboard.writeText(lineText()); toast('已複製 LINE 提醒文案，貼到 LINE 即可'); }
     catch { toast('複製失敗，請手動選取'); }
   });
 
-  function renderMorning() {
-    // 每車平均電量與低電量（≤50%）台數；老師機只彙總、不顯示姓名
-    const rows = cartGroups().map(([label, list]) => {
-      const has = list.filter((d) => d.battery != null);
-      const avg = has.length ? Math.round(has.reduce((a, d) => a + d.battery, 0) / has.length) : '—';
-      const low = list.filter((d) => d.battery != null && d.battery <= 50).length;
-      const stale = list.filter((d) => d.flags.includes('stale')).length;
-      return `<div class="morning-row"><span class="morning-cart">${esc(label)}</span>`
-        + `<span>平均 ${avg}%</span><span class="${low ? 'morning-low' : ''}">低電量 ${low} 台</span>`
-        + `<span>${stale ? `失聯／久未回報 ${stale} 台` : ''}</span></div>`;
-    }).join('');
-    $('#morningSub').textContent = `資料時間 ${when(data.generatedAt)}（每 30 分鐘自動更新）・再麻煩各班老師協助檢查充電線是否插好`;
-    $('#morningRows').innerHTML = rows;
-  }
-  $('#morningBtn').addEventListener('click', () => {
-    if (!data) { toast('資料還在讀取，請稍候再試'); return; }
-    renderMorning();
-    const m = $('#morning'); m.hidden = false;
-    if (m.requestFullscreen) m.requestFullscreen().catch(() => {});
-  });
-  $('#morningClose').addEventListener('click', () => {
-    $('#morning').hidden = true;
-    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
-  });
 
   $('#printSheetBtn').addEventListener('click', () => {
     if (!data) { toast('資料還在讀取，請稍候再試'); return; }
