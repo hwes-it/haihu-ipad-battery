@@ -1,11 +1,12 @@
 {
-  "generatedAt": "2026-12-11T15:29:13Z",
+  "generatedAt": "2026-12-13T13:31:26Z",
   "thresholds": {
     "low": 50,
     "critical": 20,
     "nightFull": 80,
     "staleHours": 72
   },
+  "note": "Jamf API 自動更新；電量為裝置最後回報值，非即時。",
   "carts": [
     {
       "key": "A",
@@ -16,7 +17,7 @@
           "code": "A-01",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:12:34Z",
+          "reportedAt": "2026-12-13T05:21:41.149Z",
           "flags": []
         },
         {
@@ -24,7 +25,7 @@
           "code": "A-02",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:37:34Z",
+          "reportedAt": "2026-12-13T12:46:40.967Z",
           "flags": []
         },
         {
@@ -32,7 +33,7 @@
           "code": "A-03",
           "teacher": false,
           "battery": 97,
-          "reportedAt": "2026-12-11T04:37:35Z",
+          "reportedAt": "2026-12-11T12:37:35.49Z",
           "flags": []
         },
         {
@@ -40,7 +41,7 @@
           "code": "A-04",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T06:12:34Z",
+          "reportedAt": "2026-12-12T14:17:34.827Z",
           "flags": []
         },
         {
@@ -48,7 +49,7 @@
           "code": "A-05",
           "teacher": false,
           "battery": 98,
-          "reportedAt": "2026-10-05T16:11:38Z",
+          "reportedAt": "2026-10-06T00:11:38.642Z",
           "flags": []
         },
         {
@@ -56,7 +57,7 @@
           "code": "A-06",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:12:34Z",
+          "reportedAt": "2026-12-13T05:21:41.106Z",
           "flags": []
         },
         {
@@ -64,7 +65,7 @@
           "code": "A-07",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:42:34Z",
+          "reportedAt": "2026-12-13T12:51:40.97Z",
           "flags": []
         },
         {
@@ -72,7 +73,7 @@
           "code": "A-08",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T18:32:34Z",
+          "reportedAt": "2026-12-13T02:41:40.95Z",
           "flags": []
         },
         {
@@ -80,7 +81,7 @@
           "code": "A-09",
           "teacher": false,
           "battery": 9,
-          "reportedAt": "2026-10-20T19:00:43Z",
+          "reportedAt": "2026-10-21T03:00:43.099Z",
           "flags": []
         },
         {
@@ -88,15 +89,15 @@
           "code": "A-10",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:47:34Z",
+          "reportedAt": "2026-12-13T12:56:40.947Z",
           "flags": []
         },
         {
           "slot": 11,
           "code": "A-11",
           "teacher": false,
-          "battery": 97,
-          "reportedAt": "2026-12-10T20:22:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T04:31:51.169Z",
           "flags": []
         },
         {
@@ -104,7 +105,7 @@
           "code": "A-12",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T18:07:34Z",
+          "reportedAt": "2026-12-13T02:16:40.814Z",
           "flags": []
         },
         {
@@ -112,7 +113,7 @@
           "code": "A-13",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:52:34Z",
+          "reportedAt": "2026-12-13T13:01:40.892Z",
           "flags": []
         },
         {
@@ -120,7 +121,7 @@
           "code": "A-14",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:47:34Z",
+          "reportedAt": "2026-12-13T05:56:40.923Z",
           "flags": []
         },
         {
@@ -128,7 +129,7 @@
           "code": "A-15",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:12:34Z",
+          "reportedAt": "2026-12-13T05:21:41.001Z",
           "flags": []
         },
         {
@@ -136,7 +137,7 @@
           "code": "A-16",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-09-09T21:47:34Z",
+          "reportedAt": "2026-09-10T05:47:34.501Z",
           "flags": []
         },
         {
@@ -144,7 +145,7 @@
           "code": "A-17",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T05:02:34Z",
+          "reportedAt": "2026-12-13T13:11:40.953Z",
           "flags": []
         },
         {
@@ -152,7 +153,7 @@
           "code": "A-18",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T05:02:34Z",
+          "reportedAt": "2026-12-13T13:11:40.959Z",
           "flags": []
         },
         {
@@ -160,7 +161,7 @@
           "code": "A-19",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T05:07:34Z",
+          "reportedAt": "2026-12-13T13:16:41.115Z",
           "flags": []
         },
         {
@@ -168,7 +169,7 @@
           "code": "A-20",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:12:34Z",
+          "reportedAt": "2026-12-11T05:12:34.382Z",
           "flags": []
         },
         {
@@ -176,7 +177,7 @@
           "code": "A-21",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T18:12:34Z",
+          "reportedAt": "2026-12-13T02:21:40.97Z",
           "flags": []
         },
         {
@@ -184,7 +185,7 @@
           "code": "A-22",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T05:07:34Z",
+          "reportedAt": "2026-12-13T13:16:41.052Z",
           "flags": []
         },
         {
@@ -192,7 +193,7 @@
           "code": "A-23",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:12:34Z",
+          "reportedAt": "2026-12-13T05:21:41.132Z",
           "flags": []
         }
       ]
@@ -205,8 +206,8 @@
           "slot": 1,
           "code": "B-01",
           "teacher": false,
-          "battery": 100,
-          "reportedAt": "2026-12-10T23:22:34Z",
+          "battery": 12,
+          "reportedAt": "2026-12-13T07:31:41.955Z",
           "flags": []
         },
         {
@@ -214,7 +215,7 @@
           "code": "B-02",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T16:27:35Z",
+          "reportedAt": "2026-12-13T00:36:40.893Z",
           "flags": []
         },
         {
@@ -222,15 +223,15 @@
           "code": "B-03",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T22:37:34Z",
+          "reportedAt": "2026-12-13T06:46:42.127Z",
           "flags": []
         },
         {
           "slot": 4,
           "code": "B-04",
           "teacher": false,
-          "battery": 98,
-          "reportedAt": "2026-12-10T18:32:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T02:41:41.321Z",
           "flags": []
         },
         {
@@ -238,7 +239,7 @@
           "code": "B-05",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:47:34Z",
+          "reportedAt": "2026-12-13T12:56:42.15Z",
           "flags": []
         },
         {
@@ -246,7 +247,7 @@
           "code": "B-06",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:52:36Z",
+          "reportedAt": "2026-12-13T13:01:41.357Z",
           "flags": []
         },
         {
@@ -254,7 +255,7 @@
           "code": "B-07",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:52:34Z",
+          "reportedAt": "2026-12-13T13:01:40.891Z",
           "flags": []
         },
         {
@@ -262,7 +263,7 @@
           "code": "B-08",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T05:12:34Z",
+          "reportedAt": "2026-12-13T13:21:41.496Z",
           "flags": []
         },
         {
@@ -270,7 +271,7 @@
           "code": "B-09",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T20:32:50Z",
+          "reportedAt": "2026-12-13T04:41:40.884Z",
           "flags": []
         },
         {
@@ -278,7 +279,7 @@
           "code": "B-10",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T05:27:34Z",
+          "reportedAt": "2026-12-12T13:32:34.468Z",
           "flags": []
         },
         {
@@ -286,7 +287,7 @@
           "code": "B-11",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T22:02:34Z",
+          "reportedAt": "2026-12-13T06:11:41.451Z",
           "flags": []
         },
         {
@@ -294,7 +295,7 @@
           "code": "B-12",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:52:34Z",
+          "reportedAt": "2026-12-13T13:01:41.803Z",
           "flags": []
         },
         {
@@ -302,7 +303,7 @@
           "code": "B-13",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:47:34Z",
+          "reportedAt": "2026-12-13T11:56:41.494Z",
           "flags": []
         },
         {
@@ -310,7 +311,7 @@
           "code": "B-14",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:57:34Z",
+          "reportedAt": "2026-12-13T13:06:40.865Z",
           "flags": []
         },
         {
@@ -318,7 +319,7 @@
           "code": "B-15",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:22:34Z",
+          "reportedAt": "2026-12-12T18:31:42.807Z",
           "flags": []
         },
         {
@@ -326,7 +327,7 @@
           "code": "B-16",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:57:34Z",
+          "reportedAt": "2026-12-13T13:06:41Z",
           "flags": []
         },
         {
@@ -334,7 +335,7 @@
           "code": "B-17",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:57:35Z",
+          "reportedAt": "2026-12-13T13:06:41.474Z",
           "flags": []
         },
         {
@@ -342,7 +343,7 @@
           "code": "B-18",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:57:34Z",
+          "reportedAt": "2026-12-13T13:06:40.974Z",
           "flags": []
         },
         {
@@ -350,15 +351,15 @@
           "code": "B-19",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:57:34Z",
+          "reportedAt": "2026-12-13T13:06:41.426Z",
           "flags": []
         },
         {
           "slot": 20,
           "code": "B-20",
           "teacher": false,
-          "battery": 73,
-          "reportedAt": "2026-12-11T01:52:35Z",
+          "battery": 59,
+          "reportedAt": "2026-12-13T10:01:57.372Z",
           "flags": []
         },
         {
@@ -366,7 +367,7 @@
           "code": "B-21",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T05:02:35Z",
+          "reportedAt": "2026-12-13T13:11:41.669Z",
           "flags": []
         },
         {
@@ -374,15 +375,15 @@
           "code": "B-22",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:52:34Z",
+          "reportedAt": "2026-12-13T09:01:42.535Z",
           "flags": []
         },
         {
           "slot": 23,
           "code": "B-23",
           "teacher": false,
-          "battery": 99,
-          "reportedAt": "2026-12-10T18:02:37Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T02:11:41.698Z",
           "flags": []
         },
         {
@@ -390,7 +391,7 @@
           "code": "B-24",
           "teacher": false,
           "battery": 24,
-          "reportedAt": "2026-10-03T23:31:49Z",
+          "reportedAt": "2026-10-04T07:31:49.207Z",
           "flags": []
         }
       ]
@@ -404,7 +405,7 @@
           "code": "C01",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:42:34Z",
+          "reportedAt": "2026-12-13T11:51:41.406Z",
           "flags": []
         },
         {
@@ -412,7 +413,7 @@
           "code": "C02",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T06:12:34Z",
+          "reportedAt": "2026-12-12T14:17:34.658Z",
           "flags": []
         },
         {
@@ -420,7 +421,7 @@
           "code": "C03",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T07:37:35Z",
+          "reportedAt": "2026-12-12T15:47:38.582Z",
           "flags": []
         },
         {
@@ -428,7 +429,7 @@
           "code": "C04",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:22:34Z",
+          "reportedAt": "2026-12-13T12:31:41.037Z",
           "flags": []
         },
         {
@@ -436,7 +437,7 @@
           "code": "C05",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:37:34Z",
+          "reportedAt": "2026-12-13T11:46:41.212Z",
           "flags": []
         },
         {
@@ -444,7 +445,7 @@
           "code": "C06",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:37:35Z",
+          "reportedAt": "2026-12-13T11:46:41.982Z",
           "flags": []
         },
         {
@@ -452,7 +453,7 @@
           "code": "C07",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:17:35Z",
+          "reportedAt": "2026-12-13T11:26:41.704Z",
           "flags": []
         },
         {
@@ -460,15 +461,15 @@
           "code": "C08",
           "teacher": false,
           "battery": 81,
-          "reportedAt": "2026-12-11T04:17:35Z",
+          "reportedAt": "2026-12-13T12:26:41.477Z",
           "flags": []
         },
         {
           "slot": 9,
           "code": "C09",
           "teacher": false,
-          "battery": 60,
-          "reportedAt": "2026-12-10T20:32:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T06:36:41.353Z",
           "flags": []
         },
         {
@@ -476,15 +477,15 @@
           "code": "C10",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T01:02:34Z",
+          "reportedAt": "2026-12-13T09:11:41.023Z",
           "flags": []
         },
         {
           "slot": 11,
           "code": "C11",
           "teacher": false,
-          "battery": 86,
-          "reportedAt": "2026-12-11T06:07:34Z",
+          "battery": 71,
+          "reportedAt": "2026-12-12T14:12:34.924Z",
           "flags": []
         },
         {
@@ -492,7 +493,7 @@
           "code": "C12",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:52:34Z",
+          "reportedAt": "2026-12-13T12:01:41.098Z",
           "flags": []
         },
         {
@@ -500,15 +501,15 @@
           "code": "C13",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T06:22:35Z",
+          "reportedAt": "2026-12-12T14:27:35.938Z",
           "flags": []
         },
         {
           "slot": 14,
           "code": "C14",
           "teacher": false,
-          "battery": 22,
-          "reportedAt": "2026-12-11T04:17:34Z",
+          "battery": 2,
+          "reportedAt": "2026-12-12T12:22:34.628Z",
           "flags": []
         },
         {
@@ -516,7 +517,7 @@
           "code": "C15",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T18:47:35Z",
+          "reportedAt": "2026-12-13T02:56:41.682Z",
           "flags": []
         },
         {
@@ -524,7 +525,7 @@
           "code": "C16",
           "teacher": false,
           "battery": 95,
-          "reportedAt": "2026-12-11T03:47:34Z",
+          "reportedAt": "2026-12-13T11:56:41.272Z",
           "flags": []
         },
         {
@@ -532,15 +533,15 @@
           "code": "C17",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T23:32:34Z",
+          "reportedAt": "2026-12-13T07:41:41.14Z",
           "flags": []
         },
         {
           "slot": 18,
           "code": "C18",
           "teacher": false,
-          "battery": 81,
-          "reportedAt": "2026-12-10T22:17:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T06:26:41.083Z",
           "flags": []
         },
         {
@@ -548,15 +549,15 @@
           "code": "C19",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:37:34Z",
+          "reportedAt": "2026-12-13T12:46:41.116Z",
           "flags": []
         },
         {
           "slot": 20,
           "code": "C20",
           "teacher": false,
-          "battery": 97,
-          "reportedAt": "2026-12-10T20:27:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T04:36:41.178Z",
           "flags": []
         },
         {
@@ -564,7 +565,7 @@
           "code": "C21",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-09T22:12:35Z",
+          "reportedAt": "2026-12-10T06:12:35.539Z",
           "flags": []
         }
       ]
@@ -578,7 +579,7 @@
           "code": "D01",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T05:07:35Z",
+          "reportedAt": "2026-12-13T13:16:41.538Z",
           "flags": []
         },
         {
@@ -586,7 +587,7 @@
           "code": "D02",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:32:35Z",
+          "reportedAt": "2026-12-13T12:41:41.718Z",
           "flags": []
         },
         {
@@ -594,15 +595,15 @@
           "code": "D03",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:07:35Z",
+          "reportedAt": "2026-12-13T11:16:41.148Z",
           "flags": []
         },
         {
           "slot": 4,
           "code": "D04",
           "teacher": false,
-          "battery": 77,
-          "reportedAt": "2026-12-10T18:02:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T02:11:41.785Z",
           "flags": []
         },
         {
@@ -610,15 +611,15 @@
           "code": "D05",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T01:37:35Z",
+          "reportedAt": "2026-12-13T09:46:41.111Z",
           "flags": []
         },
         {
           "slot": 6,
           "code": "D06",
           "teacher": false,
-          "battery": 95,
-          "reportedAt": "2026-12-11T06:47:43Z",
+          "battery": 91,
+          "reportedAt": "2026-12-12T14:52:35.706Z",
           "flags": []
         },
         {
@@ -626,7 +627,7 @@
           "code": "D07",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T18:52:35Z",
+          "reportedAt": "2026-12-13T03:01:41.917Z",
           "flags": []
         },
         {
@@ -634,7 +635,7 @@
           "code": "D08",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T08:27:34Z",
+          "reportedAt": "2026-12-12T16:37:34.576Z",
           "flags": []
         },
         {
@@ -642,7 +643,7 @@
           "code": "D09",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:47:35Z",
+          "reportedAt": "2026-12-13T11:56:41.365Z",
           "flags": []
         },
         {
@@ -650,7 +651,7 @@
           "code": "D10",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T23:17:35Z",
+          "reportedAt": "2026-12-13T08:37:25.48Z",
           "flags": []
         },
         {
@@ -658,7 +659,7 @@
           "code": "D11",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T11:37:34Z",
+          "reportedAt": "2026-12-12T19:46:41.064Z",
           "flags": []
         },
         {
@@ -666,15 +667,15 @@
           "code": "D12",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:47:35Z",
+          "reportedAt": "2026-12-13T11:56:41.931Z",
           "flags": []
         },
         {
           "slot": 13,
           "code": "D13",
           "teacher": false,
-          "battery": 95,
-          "reportedAt": "2026-12-10T17:57:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T02:06:41.788Z",
           "flags": []
         },
         {
@@ -682,15 +683,15 @@
           "code": "D14",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:57:34Z",
+          "reportedAt": "2026-12-13T09:06:41.126Z",
           "flags": []
         },
         {
           "slot": 15,
           "code": "D15",
           "teacher": false,
-          "battery": 97,
-          "reportedAt": "2026-12-10T19:22:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T03:31:41.764Z",
           "flags": []
         },
         {
@@ -698,7 +699,7 @@
           "code": "D16",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:47:35Z",
+          "reportedAt": "2026-12-13T11:56:41.848Z",
           "flags": []
         },
         {
@@ -706,7 +707,7 @@
           "code": "D17",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T17:42:34Z",
+          "reportedAt": "2026-12-13T01:51:41.816Z",
           "flags": []
         },
         {
@@ -714,7 +715,7 @@
           "code": "D18",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:02:35Z",
+          "reportedAt": "2026-12-13T11:11:41.649Z",
           "flags": []
         },
         {
@@ -722,7 +723,7 @@
           "code": "D19",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:22:35Z",
+          "reportedAt": "2026-12-13T11:31:41.845Z",
           "flags": []
         },
         {
@@ -730,7 +731,7 @@
           "code": "D20",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T17:47:34Z",
+          "reportedAt": "2026-12-13T01:56:41.276Z",
           "flags": []
         },
         {
@@ -738,7 +739,7 @@
           "code": "D21",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T19:32:35Z",
+          "reportedAt": "2026-12-13T03:41:41.254Z",
           "flags": []
         }
       ]
@@ -752,7 +753,7 @@
           "code": "E01",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T04:07:35Z",
+          "reportedAt": "2026-12-13T12:16:41.976Z",
           "flags": []
         },
         {
@@ -760,7 +761,7 @@
           "code": "E02",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T01:07:34Z",
+          "reportedAt": "2026-12-13T09:16:41.713Z",
           "flags": []
         },
         {
@@ -768,7 +769,7 @@
           "code": "E03",
           "teacher": false,
           "battery": 11,
-          "reportedAt": "2026-10-22T18:51:08Z",
+          "reportedAt": "2026-10-23T02:51:08.825Z",
           "flags": []
         },
         {
@@ -776,7 +777,7 @@
           "code": "E04",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:02:35Z",
+          "reportedAt": "2026-12-13T08:31:41.495Z",
           "flags": []
         },
         {
@@ -792,7 +793,7 @@
           "code": "E06",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T23:32:35Z",
+          "reportedAt": "2026-12-13T07:41:41.885Z",
           "flags": []
         },
         {
@@ -800,7 +801,7 @@
           "code": "E07",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:12:35Z",
+          "reportedAt": "2026-12-13T08:21:41.352Z",
           "flags": []
         },
         {
@@ -808,7 +809,7 @@
           "code": "E08",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:12:35Z",
+          "reportedAt": "2026-12-13T08:21:41.209Z",
           "flags": []
         },
         {
@@ -816,7 +817,7 @@
           "code": "E09",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T05:52:34Z",
+          "reportedAt": "2026-12-12T13:57:35.135Z",
           "flags": []
         },
         {
@@ -824,7 +825,7 @@
           "code": "E10",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:22:34Z",
+          "reportedAt": "2026-12-13T08:31:42.032Z",
           "flags": []
         },
         {
@@ -832,7 +833,7 @@
           "code": "E11",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:27:34Z",
+          "reportedAt": "2026-12-13T08:36:41.883Z",
           "flags": []
         },
         {
@@ -840,7 +841,7 @@
           "code": "E12",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:47:34Z",
+          "reportedAt": "2026-12-13T08:56:42.055Z",
           "flags": []
         },
         {
@@ -848,7 +849,7 @@
           "code": "E13",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T07:52:35Z",
+          "reportedAt": "2026-12-12T16:02:34.771Z",
           "flags": []
         },
         {
@@ -856,7 +857,7 @@
           "code": "E14",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:22:35Z",
+          "reportedAt": "2026-12-13T08:31:41.728Z",
           "flags": []
         },
         {
@@ -864,7 +865,7 @@
           "code": "E15",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:12:34Z",
+          "reportedAt": "2026-12-13T08:21:41.251Z",
           "flags": []
         },
         {
@@ -872,7 +873,7 @@
           "code": "E16",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:22:35Z",
+          "reportedAt": "2026-12-13T05:31:41.653Z",
           "flags": []
         },
         {
@@ -880,7 +881,7 @@
           "code": "E17",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-09-09T20:22:35Z",
+          "reportedAt": "2026-09-10T04:22:35.942Z",
           "flags": []
         },
         {
@@ -888,7 +889,7 @@
           "code": "E18",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:22:34Z",
+          "reportedAt": "2026-12-13T08:31:41.631Z",
           "flags": []
         },
         {
@@ -896,7 +897,7 @@
           "code": "E19",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:52:34Z",
+          "reportedAt": "2026-12-13T09:01:41.93Z",
           "flags": []
         },
         {
@@ -904,7 +905,7 @@
           "code": "E20",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:12:35Z",
+          "reportedAt": "2026-12-13T08:21:41.803Z",
           "flags": []
         }
       ]
@@ -917,8 +918,8 @@
           "slot": 1,
           "code": "F01",
           "teacher": false,
-          "battery": 66,
-          "reportedAt": "2026-12-11T01:47:34Z",
+          "battery": 28,
+          "reportedAt": "2026-12-12T09:52:34.414Z",
           "flags": []
         },
         {
@@ -926,7 +927,7 @@
           "code": "F02",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T02:02:35Z",
+          "reportedAt": "2026-12-13T10:11:41.699Z",
           "flags": []
         },
         {
@@ -934,7 +935,7 @@
           "code": "F03",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:12:35Z",
+          "reportedAt": "2026-12-13T11:21:42.09Z",
           "flags": []
         },
         {
@@ -942,15 +943,15 @@
           "code": "F04",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:12:35Z",
+          "reportedAt": "2026-12-12T11:22:34.474Z",
           "flags": []
         },
         {
           "slot": 5,
           "code": "F05",
           "teacher": false,
-          "battery": 93,
-          "reportedAt": "2026-12-10T17:27:36Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T01:36:41.619Z",
           "flags": []
         },
         {
@@ -958,7 +959,7 @@
           "code": "F06",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T08:22:35Z",
+          "reportedAt": "2026-12-12T16:32:34.713Z",
           "flags": []
         },
         {
@@ -966,7 +967,7 @@
           "code": "F07",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:02:34Z",
+          "reportedAt": "2026-12-13T11:11:42.029Z",
           "flags": []
         },
         {
@@ -974,7 +975,7 @@
           "code": "F08",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T01:42:34Z",
+          "reportedAt": "2026-12-13T09:51:41.815Z",
           "flags": []
         },
         {
@@ -982,7 +983,7 @@
           "code": "F09",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:17:34Z",
+          "reportedAt": "2026-12-13T11:26:41.046Z",
           "flags": []
         },
         {
@@ -990,7 +991,7 @@
           "code": "F10",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T18:42:34Z",
+          "reportedAt": "2026-12-13T02:51:41.075Z",
           "flags": []
         },
         {
@@ -998,7 +999,7 @@
           "code": "F11",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T07:32:34Z",
+          "reportedAt": "2026-12-12T15:42:34.496Z",
           "flags": []
         },
         {
@@ -1006,7 +1007,7 @@
           "code": "F12",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:07:40Z",
+          "reportedAt": "2026-12-13T11:16:41.374Z",
           "flags": []
         },
         {
@@ -1014,7 +1015,7 @@
           "code": "F13",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:32:35Z",
+          "reportedAt": "2026-12-13T05:41:41.392Z",
           "flags": []
         },
         {
@@ -1022,7 +1023,7 @@
           "code": "F14",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T18:32:34Z",
+          "reportedAt": "2026-12-13T02:41:40.997Z",
           "flags": []
         },
         {
@@ -1030,7 +1031,7 @@
           "code": "F15",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T17:25:59Z",
+          "reportedAt": "2026-12-13T01:31:40.946Z",
           "flags": []
         },
         {
@@ -1038,7 +1039,7 @@
           "code": "F16",
           "teacher": false,
           "battery": 87,
-          "reportedAt": "2026-12-10T15:02:34Z",
+          "reportedAt": "2026-12-10T23:02:34.313Z",
           "flags": []
         },
         {
@@ -1046,7 +1047,7 @@
           "code": "F17",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T19:02:34Z",
+          "reportedAt": "2026-12-13T03:11:41.077Z",
           "flags": []
         },
         {
@@ -1054,7 +1055,7 @@
           "code": "F18",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T17:32:34Z",
+          "reportedAt": "2026-12-13T01:41:40.98Z",
           "flags": []
         },
         {
@@ -1062,7 +1063,7 @@
           "code": "F19",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T02:57:35Z",
+          "reportedAt": "2026-12-13T11:06:41.804Z",
           "flags": []
         },
         {
@@ -1070,7 +1071,7 @@
           "code": "F20",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T02:57:34Z",
+          "reportedAt": "2026-12-13T11:06:41.734Z",
           "flags": []
         },
         {
@@ -1092,7 +1093,7 @@
           "code": "G01",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T16:37:35Z",
+          "reportedAt": "2026-12-13T00:51:41.912Z",
           "flags": []
         },
         {
@@ -1100,15 +1101,15 @@
           "code": "G02",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T17:42:35Z",
+          "reportedAt": "2026-12-13T01:51:43.098Z",
           "flags": []
         },
         {
           "slot": 3,
           "code": "G03",
           "teacher": false,
-          "battery": 39,
-          "reportedAt": "2026-12-11T06:47:35Z",
+          "battery": 35,
+          "reportedAt": "2026-12-12T14:52:38.906Z",
           "flags": []
         },
         {
@@ -1116,15 +1117,15 @@
           "code": "G04",
           "teacher": false,
           "battery": 3,
-          "reportedAt": "2026-12-10T16:52:35Z",
+          "reportedAt": "2026-12-11T00:52:35.838Z",
           "flags": []
         },
         {
           "slot": 5,
           "code": "G05",
           "teacher": false,
-          "battery": 34,
-          "reportedAt": "2026-12-10T18:02:35Z",
+          "battery": 28,
+          "reportedAt": "2026-12-13T02:11:42.041Z",
           "flags": []
         },
         {
@@ -1132,15 +1133,15 @@
           "code": "G06",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T19:12:35Z",
+          "reportedAt": "2026-12-13T03:21:41.309Z",
           "flags": []
         },
         {
           "slot": 7,
           "code": "G07",
           "teacher": false,
-          "battery": 100,
-          "reportedAt": "2026-12-10T21:32:34Z",
+          "battery": 99,
+          "reportedAt": "2026-12-13T05:41:42.37Z",
           "flags": []
         },
         {
@@ -1148,15 +1149,15 @@
           "code": "G08",
           "teacher": false,
           "battery": 19,
-          "reportedAt": "2026-12-10T18:13:46Z",
+          "reportedAt": "2026-12-11T02:13:46.839Z",
           "flags": []
         },
         {
           "slot": 9,
           "code": "G09",
           "teacher": false,
-          "battery": 99,
-          "reportedAt": "2026-12-10T18:22:35Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T02:31:42.405Z",
           "flags": []
         },
         {
@@ -1164,7 +1165,7 @@
           "code": "G10",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T16:12:35Z",
+          "reportedAt": "2026-12-13T00:21:41.447Z",
           "flags": []
         },
         {
@@ -1172,7 +1173,7 @@
           "code": "G11",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:37:34Z",
+          "reportedAt": "2026-12-13T08:46:41.504Z",
           "flags": []
         },
         {
@@ -1180,23 +1181,23 @@
           "code": "G12",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:37:35Z",
+          "reportedAt": "2026-12-13T05:46:41.62Z",
           "flags": []
         },
         {
           "slot": 13,
           "code": "G13",
           "teacher": false,
-          "battery": 54,
-          "reportedAt": "2026-12-10T16:22:34Z",
+          "battery": 34,
+          "reportedAt": "2026-12-13T00:31:41.534Z",
           "flags": []
         },
         {
           "slot": 14,
           "code": "G14",
           "teacher": false,
-          "battery": 1,
-          "reportedAt": "2026-12-10T18:16:47Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T02:21:42.276Z",
           "flags": []
         },
         {
@@ -1204,7 +1205,7 @@
           "code": "G15",
           "teacher": false,
           "battery": 1,
-          "reportedAt": "2026-12-10T18:21:11Z",
+          "reportedAt": "2026-12-11T02:21:11.607Z",
           "flags": []
         },
         {
@@ -1212,15 +1213,15 @@
           "code": "G16",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T16:32:35Z",
+          "reportedAt": "2026-12-13T00:41:41.163Z",
           "flags": []
         },
         {
           "slot": 17,
           "code": "G17",
           "teacher": false,
-          "battery": 100,
-          "reportedAt": "2026-12-10T17:51:00Z",
+          "battery": 88,
+          "reportedAt": "2026-12-13T01:56:41.336Z",
           "flags": []
         },
         {
@@ -1228,7 +1229,7 @@
           "code": "G18",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:27:35Z",
+          "reportedAt": "2026-12-13T05:36:41.055Z",
           "flags": []
         },
         {
@@ -1236,15 +1237,15 @@
           "code": "G19",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T16:17:34Z",
+          "reportedAt": "2026-12-13T00:26:41.456Z",
           "flags": []
         },
         {
           "slot": 20,
           "code": "G20",
           "teacher": false,
-          "battery": 53,
-          "reportedAt": "2026-12-10T17:42:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T01:51:41.978Z",
           "flags": []
         },
         {
@@ -1252,7 +1253,7 @@
           "code": "G21",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T01:32:35Z",
+          "reportedAt": "2026-12-12T09:37:35.539Z",
           "flags": []
         }
       ]
@@ -1265,16 +1266,16 @@
           "slot": 1,
           "code": "H01",
           "teacher": false,
-          "battery": 88,
-          "reportedAt": "2026-12-10T18:32:35Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T02:41:41.511Z",
           "flags": []
         },
         {
           "slot": 2,
           "code": "H02",
           "teacher": false,
-          "battery": 98,
-          "reportedAt": "2026-12-09T23:07:35Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T06:58:59.059Z",
           "flags": []
         },
         {
@@ -1282,31 +1283,31 @@
           "code": "H03",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T01:57:35Z",
+          "reportedAt": "2026-12-13T10:06:41.553Z",
           "flags": []
         },
         {
           "slot": 4,
           "code": "H04",
           "teacher": false,
-          "battery": 97,
-          "reportedAt": "2026-12-10T10:22:35Z",
+          "battery": 100,
+          "reportedAt": "2026-12-12T18:31:41.856Z",
           "flags": []
         },
         {
           "slot": 5,
           "code": "H05",
           "teacher": false,
-          "battery": 99,
-          "reportedAt": "2026-12-10T10:17:35Z",
+          "battery": 100,
+          "reportedAt": "2026-12-12T18:26:41.892Z",
           "flags": []
         },
         {
           "slot": 6,
           "code": "H06",
           "teacher": false,
-          "battery": 82,
-          "reportedAt": "2026-12-10T10:17:35Z",
+          "battery": 100,
+          "reportedAt": "2026-12-12T18:26:41.747Z",
           "flags": []
         },
         {
@@ -1314,95 +1315,95 @@
           "code": "H07",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T20:17:35Z",
+          "reportedAt": "2026-12-13T04:26:41.509Z",
           "flags": []
         },
         {
           "slot": 8,
           "code": "H08",
           "teacher": false,
-          "battery": 57,
-          "reportedAt": "2026-12-10T10:37:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-12T18:46:41.87Z",
           "flags": []
         },
         {
           "slot": 9,
           "code": "H09",
           "teacher": false,
-          "battery": 52,
-          "reportedAt": "2026-12-10T18:22:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T02:31:41.281Z",
           "flags": []
         },
         {
           "slot": 10,
           "code": "H10",
           "teacher": false,
-          "battery": 28,
-          "reportedAt": "2026-12-10T16:07:34Z",
+          "battery": 7,
+          "reportedAt": "2026-12-13T00:16:41.818Z",
           "flags": []
         },
         {
           "slot": 11,
           "code": "H11",
           "teacher": false,
-          "battery": 83,
-          "reportedAt": "2026-12-10T11:47:34Z",
+          "battery": 56,
+          "reportedAt": "2026-12-12T19:56:41.027Z",
           "flags": []
         },
         {
           "slot": 12,
           "code": "H12",
           "teacher": false,
-          "battery": 89,
-          "reportedAt": "2026-12-10T10:37:34Z",
+          "battery": 59,
+          "reportedAt": "2026-12-12T18:56:41.372Z",
           "flags": []
         },
         {
           "slot": 13,
           "code": "H13",
           "teacher": false,
-          "battery": 84,
-          "reportedAt": "2026-12-10T18:37:35Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T02:46:41.549Z",
           "flags": []
         },
         {
           "slot": 14,
           "code": "H14",
           "teacher": false,
-          "battery": 87,
-          "reportedAt": "2026-12-10T10:17:35Z",
+          "battery": 100,
+          "reportedAt": "2026-12-12T18:26:41.865Z",
           "flags": []
         },
         {
           "slot": 15,
           "code": "H15",
           "teacher": false,
-          "battery": 39,
-          "reportedAt": "2026-12-11T01:27:34Z",
+          "battery": 7,
+          "reportedAt": "2026-12-12T09:32:34.472Z",
           "flags": []
         },
         {
           "slot": 16,
           "code": "H16",
           "teacher": false,
-          "battery": 59,
-          "reportedAt": "2026-12-11T04:12:35Z",
+          "battery": 55,
+          "reportedAt": "2026-12-13T12:21:41.749Z",
           "flags": []
         },
         {
           "slot": 17,
           "code": "H17",
           "teacher": false,
-          "battery": 84,
-          "reportedAt": "2026-12-10T19:07:34Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T03:16:41.593Z",
           "flags": []
         },
         {
           "slot": 18,
           "code": "H18",
           "teacher": false,
-          "battery": 75,
-          "reportedAt": "2026-12-10T17:42:35Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T01:51:41.447Z",
           "flags": []
         },
         {
@@ -1410,15 +1411,15 @@
           "code": "H19",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T00:52:35Z",
+          "reportedAt": "2026-12-13T09:01:41.771Z",
           "flags": []
         },
         {
           "slot": 20,
           "code": "H20",
           "teacher": false,
-          "battery": 56,
-          "reportedAt": "2026-12-11T01:02:34Z",
+          "battery": 51,
+          "reportedAt": "2026-12-13T09:11:41.401Z",
           "flags": []
         }
       ]
@@ -1432,7 +1433,7 @@
           "code": "I01",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:17:35Z",
+          "reportedAt": "2026-12-12T18:26:42.057Z",
           "flags": []
         },
         {
@@ -1440,7 +1441,7 @@
           "code": "I02",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:52:36Z",
+          "reportedAt": "2026-12-12T19:01:41.059Z",
           "flags": []
         },
         {
@@ -1448,7 +1449,7 @@
           "code": "I03",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T13:32:34Z",
+          "reportedAt": "2026-12-12T21:41:42.175Z",
           "flags": []
         },
         {
@@ -1456,7 +1457,7 @@
           "code": "I04",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:57:35Z",
+          "reportedAt": "2026-12-12T19:06:41.68Z",
           "flags": []
         },
         {
@@ -1464,7 +1465,7 @@
           "code": "I05",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:27:34Z",
+          "reportedAt": "2026-12-12T18:36:41.626Z",
           "flags": []
         },
         {
@@ -1472,7 +1473,7 @@
           "code": "I06",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:37:35Z",
+          "reportedAt": "2026-12-12T18:46:41.797Z",
           "flags": []
         },
         {
@@ -1480,7 +1481,7 @@
           "code": "I07",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:32:44Z",
+          "reportedAt": "2026-12-12T18:41:41.455Z",
           "flags": []
         },
         {
@@ -1488,7 +1489,7 @@
           "code": "I08",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-11-17T17:51:53Z",
+          "reportedAt": "2026-11-18T01:51:53.169Z",
           "flags": []
         },
         {
@@ -1496,7 +1497,7 @@
           "code": "I09",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:27:35Z",
+          "reportedAt": "2026-12-12T18:36:41.885Z",
           "flags": []
         },
         {
@@ -1504,7 +1505,7 @@
           "code": "I10",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:22:34Z",
+          "reportedAt": "2026-12-12T18:31:41.604Z",
           "flags": []
         },
         {
@@ -1512,7 +1513,7 @@
           "code": "I11",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T16:22:34Z",
+          "reportedAt": "2026-12-13T00:31:41.95Z",
           "flags": []
         },
         {
@@ -1520,7 +1521,7 @@
           "code": "I12",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T11:02:34Z",
+          "reportedAt": "2026-12-12T19:11:41.011Z",
           "flags": []
         },
         {
@@ -1528,7 +1529,7 @@
           "code": "I13",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T18:57:35Z",
+          "reportedAt": "2026-12-13T03:06:41.979Z",
           "flags": []
         },
         {
@@ -1536,7 +1537,7 @@
           "code": "I14",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T19:40:04Z",
+          "reportedAt": "2026-12-13T03:46:41.41Z",
           "flags": []
         },
         {
@@ -1544,7 +1545,7 @@
           "code": "I15",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T11:32:35Z",
+          "reportedAt": "2026-12-12T19:41:41.85Z",
           "flags": []
         },
         {
@@ -1552,7 +1553,7 @@
           "code": "I16",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:12:34Z",
+          "reportedAt": "2026-12-12T18:21:42.082Z",
           "flags": []
         },
         {
@@ -1560,7 +1561,7 @@
           "code": "I17",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T16:37:34Z",
+          "reportedAt": "2026-12-13T00:46:41.095Z",
           "flags": []
         },
         {
@@ -1568,7 +1569,7 @@
           "code": "I18",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:17:34Z",
+          "reportedAt": "2026-12-12T18:26:41.441Z",
           "flags": []
         },
         {
@@ -1576,7 +1577,7 @@
           "code": "I19",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:17:35Z",
+          "reportedAt": "2026-12-12T18:26:41.58Z",
           "flags": []
         },
         {
@@ -1584,7 +1585,7 @@
           "code": "I20",
           "teacher": false,
           "battery": 2,
-          "reportedAt": "2026-12-04T10:22:34Z",
+          "reportedAt": "2026-12-04T18:22:34.784Z",
           "flags": []
         },
         {
@@ -1592,7 +1593,7 @@
           "code": "I21",
           "teacher": false,
           "battery": 6,
-          "reportedAt": "2026-11-21T19:31:22Z",
+          "reportedAt": "2026-11-22T03:31:22.033Z",
           "flags": []
         },
         {
@@ -1600,7 +1601,7 @@
           "code": "I22",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-11-03T08:12:28Z",
+          "reportedAt": "2026-11-03T16:12:28.595Z",
           "flags": []
         },
         {
@@ -1608,15 +1609,15 @@
           "code": "I23",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T10:27:34Z",
+          "reportedAt": "2026-12-12T18:36:41.864Z",
           "flags": []
         },
         {
           "slot": 24,
           "code": "I24",
           "teacher": false,
-          "battery": 63,
-          "reportedAt": "2026-12-11T01:52:34Z",
+          "battery": 52,
+          "reportedAt": "2026-12-13T10:01:42.03Z",
           "flags": []
         }
       ]
@@ -1630,7 +1631,7 @@
           "code": "J01",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T01:07:35Z",
+          "reportedAt": "2026-12-13T09:16:41.59Z",
           "flags": []
         },
         {
@@ -1638,7 +1639,7 @@
           "code": "J02",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T01:07:34Z",
+          "reportedAt": "2026-12-13T09:16:40.983Z",
           "flags": []
         },
         {
@@ -1646,7 +1647,7 @@
           "code": "J03",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T08:57:35Z",
+          "reportedAt": "2026-12-12T17:07:35.269Z",
           "flags": []
         },
         {
@@ -1654,7 +1655,7 @@
           "code": "J04",
           "teacher": false,
           "battery": 87,
-          "reportedAt": "2026-12-11T00:27:34Z",
+          "reportedAt": "2026-12-13T08:36:41.555Z",
           "flags": []
         },
         {
@@ -1662,7 +1663,7 @@
           "code": "J05",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T12:27:35Z",
+          "reportedAt": "2026-12-12T20:36:41.604Z",
           "flags": []
         },
         {
@@ -1670,7 +1671,7 @@
           "code": "J06",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T19:02:43Z",
+          "reportedAt": "2026-12-13T03:11:41.283Z",
           "flags": []
         },
         {
@@ -1678,7 +1679,7 @@
           "code": "J07",
           "teacher": false,
           "battery": 92,
-          "reportedAt": "2026-12-10T14:32:34Z",
+          "reportedAt": "2026-12-12T22:41:41.697Z",
           "flags": []
         },
         {
@@ -1686,7 +1687,7 @@
           "code": "J08",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T11:37:35Z",
+          "reportedAt": "2026-12-12T19:46:41.764Z",
           "flags": []
         },
         {
@@ -1694,15 +1695,15 @@
           "code": "J09",
           "teacher": false,
           "battery": 98,
-          "reportedAt": "2026-12-10T12:32:34Z",
+          "reportedAt": "2026-12-12T20:41:41.415Z",
           "flags": []
         },
         {
           "slot": 10,
           "code": "J10",
           "teacher": false,
-          "battery": 59,
-          "reportedAt": "2026-12-11T00:17:35Z",
+          "battery": 23,
+          "reportedAt": "2026-12-13T08:26:41.936Z",
           "flags": []
         },
         {
@@ -1710,15 +1711,15 @@
           "code": "J11",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T12:02:35Z",
+          "reportedAt": "2026-12-12T20:11:41.894Z",
           "flags": []
         },
         {
           "slot": 12,
           "code": "J12",
           "teacher": false,
-          "battery": 87,
-          "reportedAt": "2026-12-10T09:47:34Z",
+          "battery": 50,
+          "reportedAt": "2026-12-12T17:56:41.42Z",
           "flags": []
         },
         {
@@ -1726,7 +1727,7 @@
           "code": "J13",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:22:35Z",
+          "reportedAt": "2026-12-13T05:31:42.263Z",
           "flags": []
         },
         {
@@ -1734,7 +1735,7 @@
           "code": "J14",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T15:40:50Z",
+          "reportedAt": "2026-12-12T23:46:41.188Z",
           "flags": []
         },
         {
@@ -1742,7 +1743,7 @@
           "code": "J15",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T12:42:35Z",
+          "reportedAt": "2026-12-12T20:51:41.618Z",
           "flags": []
         },
         {
@@ -1750,15 +1751,15 @@
           "code": "J16",
           "teacher": false,
           "battery": 95,
-          "reportedAt": "2026-12-10T10:37:34Z",
+          "reportedAt": "2026-12-12T19:06:41.665Z",
           "flags": []
         },
         {
           "slot": 17,
           "code": "J17",
           "teacher": false,
-          "battery": 78,
-          "reportedAt": "2026-12-10T23:37:34Z",
+          "battery": 56,
+          "reportedAt": "2026-12-13T07:46:41.413Z",
           "flags": []
         },
         {
@@ -1766,7 +1767,7 @@
           "code": "J18",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T23:32:35Z",
+          "reportedAt": "2026-12-13T07:41:41.538Z",
           "flags": []
         },
         {
@@ -1774,7 +1775,7 @@
           "code": "J19",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T21:47:35Z",
+          "reportedAt": "2026-12-13T05:56:42.078Z",
           "flags": []
         },
         {
@@ -1782,7 +1783,7 @@
           "code": "J20",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T12:07:35Z",
+          "reportedAt": "2026-12-12T20:16:41.433Z",
           "flags": []
         },
         {
@@ -1790,7 +1791,7 @@
           "code": "J21",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T12:42:34Z",
+          "reportedAt": "2026-12-12T20:51:41.017Z",
           "flags": []
         },
         {
@@ -1798,15 +1799,15 @@
           "code": "J22",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T06:12:35Z",
+          "reportedAt": "2026-12-12T14:17:53.59Z",
           "flags": []
         },
         {
           "slot": 23,
           "code": "J23",
           "teacher": false,
-          "battery": 47,
-          "reportedAt": "2026-12-10T17:52:34Z",
+          "battery": 41,
+          "reportedAt": "2026-12-13T02:01:41.528Z",
           "flags": []
         }
       ]
@@ -1819,8 +1820,8 @@
           "slot": 1,
           "code": "T01-依琦",
           "teacher": true,
-          "battery": 56,
-          "reportedAt": "2026-12-10T19:02:35Z",
+          "battery": 100,
+          "reportedAt": "2026-12-13T03:11:41.232Z",
           "flags": []
         },
         {
@@ -1828,39 +1829,39 @@
           "code": "T02-麗芳",
           "teacher": true,
           "battery": 11,
-          "reportedAt": "2026-09-30T19:00:07Z",
+          "reportedAt": "2026-10-01T03:00:07.099Z",
           "flags": []
         },
         {
           "slot": 3,
           "code": "T03-佳紋",
           "teacher": true,
-          "battery": 59,
-          "reportedAt": "2026-12-10T11:07:34Z",
+          "battery": 55,
+          "reportedAt": "2026-12-12T19:23:58.937Z",
           "flags": []
         },
         {
           "slot": 4,
           "code": "T04-哲溢",
           "teacher": true,
-          "battery": 100,
-          "reportedAt": "2026-12-10T21:22:35Z",
+          "battery": 93,
+          "reportedAt": "2026-12-13T05:31:42.047Z",
           "flags": []
         },
         {
           "slot": 5,
           "code": "T05-麗雪",
           "teacher": true,
-          "battery": 32,
-          "reportedAt": "2026-12-10T12:23:56Z",
+          "battery": 12,
+          "reportedAt": "2026-12-13T01:44:21.356Z",
           "flags": []
         },
         {
           "slot": 6,
           "code": "T06-志宏",
           "teacher": true,
-          "battery": 83,
-          "reportedAt": "2026-12-10T23:07:35Z",
+          "battery": 68,
+          "reportedAt": "2026-12-13T07:16:41.504Z",
           "flags": []
         },
         {
@@ -1868,7 +1869,7 @@
           "code": "T07-亮期",
           "teacher": true,
           "battery": 100,
-          "reportedAt": "2026-12-11T03:32:34Z",
+          "reportedAt": "2026-12-13T11:41:41.079Z",
           "flags": []
         },
         {
@@ -1876,23 +1877,23 @@
           "code": "T07-亮期",
           "teacher": true,
           "battery": 5,
-          "reportedAt": "2026-10-13T13:32:00Z",
+          "reportedAt": "2026-10-13T21:32:00.692Z",
           "flags": []
         },
         {
           "slot": 9,
           "code": "T08-陳嘉雄",
           "teacher": true,
-          "battery": 100,
-          "reportedAt": "2026-12-11T04:57:35Z",
+          "battery": 93,
+          "reportedAt": "2026-12-13T13:06:41.618Z",
           "flags": []
         },
         {
           "slot": 10,
           "code": "T09-瑞秋",
           "teacher": true,
-          "battery": 94,
-          "reportedAt": "2026-12-11T02:32:35Z",
+          "battery": 79,
+          "reportedAt": "2026-12-13T10:41:41.848Z",
           "flags": []
         },
         {
@@ -1900,7 +1901,7 @@
           "code": "T10-彥綾",
           "teacher": true,
           "battery": 100,
-          "reportedAt": "2026-12-10T22:42:34Z",
+          "reportedAt": "2026-12-13T06:51:41.86Z",
           "flags": []
         },
         {
@@ -1908,7 +1909,7 @@
           "code": "T11-簡依婷",
           "teacher": true,
           "battery": 88,
-          "reportedAt": "2026-12-10T17:02:35Z",
+          "reportedAt": "2026-12-11T01:02:35.504Z",
           "flags": []
         },
         {
@@ -1916,15 +1917,15 @@
           "code": "T12-吳芷陵",
           "teacher": true,
           "battery": 9,
-          "reportedAt": "2026-12-07T17:42:34Z",
+          "reportedAt": "2026-12-08T01:42:34.819Z",
           "flags": []
         },
         {
           "slot": 14,
           "code": "T13-陳品儒",
           "teacher": true,
-          "battery": 67,
-          "reportedAt": "2026-12-10T21:42:34Z",
+          "battery": 66,
+          "reportedAt": "2026-12-13T06:03:13.76Z",
           "flags": []
         }
       ]
@@ -1938,7 +1939,7 @@
           "code": "114備01",
           "teacher": false,
           "battery": 5,
-          "reportedAt": "2026-12-10T20:22:35Z",
+          "reportedAt": "2026-12-11T04:22:35.236Z",
           "flags": []
         },
         {
@@ -1946,7 +1947,7 @@
           "code": "114備02",
           "teacher": false,
           "battery": 9,
-          "reportedAt": "2026-12-03T00:22:55Z",
+          "reportedAt": "2026-12-03T08:22:55.399Z",
           "flags": []
         },
         {
@@ -1954,7 +1955,7 @@
           "code": "114備03",
           "teacher": false,
           "battery": 3,
-          "reportedAt": "2026-12-06T09:42:35Z",
+          "reportedAt": "2026-12-06T17:42:35.155Z",
           "flags": []
         },
         {
@@ -1962,7 +1963,7 @@
           "code": "114備04",
           "teacher": false,
           "battery": 3,
-          "reportedAt": "2026-12-05T20:11:17Z",
+          "reportedAt": "2026-12-06T04:11:17.864Z",
           "flags": []
         },
         {
@@ -1970,7 +1971,7 @@
           "code": "114備05",
           "teacher": false,
           "battery": 2,
-          "reportedAt": "2026-12-07T06:17:35Z",
+          "reportedAt": "2026-12-07T14:17:35.117Z",
           "flags": []
         },
         {
@@ -1978,7 +1979,7 @@
           "code": "114備20(尚未有產編)",
           "teacher": false,
           "battery": 4,
-          "reportedAt": "2026-11-18T01:28:50Z",
+          "reportedAt": "2026-11-18T09:28:50.901Z",
           "flags": []
         },
         {
@@ -1986,7 +1987,7 @@
           "code": "115備用",
           "teacher": false,
           "battery": 3,
-          "reportedAt": "2026-12-06T01:27:35Z",
+          "reportedAt": "2026-12-06T09:27:35.206Z",
           "flags": []
         },
         {
@@ -1994,7 +1995,7 @@
           "code": "C-04",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T22:57:34Z",
+          "reportedAt": "2026-12-13T07:06:40.873Z",
           "flags": []
         },
         {
@@ -2002,7 +2003,7 @@
           "code": "C-05",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T01:32:14Z",
+          "reportedAt": "2026-12-13T10:05:29.197Z",
           "flags": []
         },
         {
@@ -2010,7 +2011,7 @@
           "code": "C-06",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T22:57:35Z",
+          "reportedAt": "2026-12-13T07:06:42.223Z",
           "flags": []
         },
         {
@@ -2018,7 +2019,7 @@
           "code": "C-07",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T22:57:40Z",
+          "reportedAt": "2026-12-13T07:06:42.408Z",
           "flags": []
         },
         {
@@ -2026,7 +2027,7 @@
           "code": "C-08",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T22:57:34Z",
+          "reportedAt": "2026-12-13T07:06:41.483Z",
           "flags": []
         },
         {
@@ -2034,7 +2035,7 @@
           "code": "C-09",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T22:57:35Z",
+          "reportedAt": "2026-12-13T07:06:42.551Z",
           "flags": []
         },
         {
@@ -2042,7 +2043,7 @@
           "code": "C-10",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T23:02:36Z",
+          "reportedAt": "2026-12-13T07:11:44.457Z",
           "flags": []
         },
         {
@@ -2050,7 +2051,7 @@
           "code": "C-11",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T23:02:36Z",
+          "reportedAt": "2026-12-13T07:11:42.576Z",
           "flags": []
         },
         {
@@ -2058,7 +2059,7 @@
           "code": "C-12",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-11T01:22:34Z",
+          "reportedAt": "2026-12-13T09:31:42.361Z",
           "flags": []
         },
         {
@@ -2066,7 +2067,7 @@
           "code": "C-13",
           "teacher": false,
           "battery": 100,
-          "reportedAt": "2026-12-10T23:02:34Z",
+          "reportedAt": "2026-12-13T07:11:41.533Z",
           "flags": []
         }
       ]
@@ -2080,7 +2081,7 @@
           "code": "40212",
           "teacher": false,
           "battery": 67,
-          "reportedAt": "2025-12-14T21:16:33Z",
+          "reportedAt": "2025-12-15T05:16:33.788Z",
           "flags": []
         },
         {
@@ -2088,7 +2089,7 @@
           "code": "I17",
           "teacher": false,
           "battery": 2,
-          "reportedAt": "2026-11-04T21:46:56Z",
+          "reportedAt": "2026-11-05T05:46:56.802Z",
           "flags": []
         },
         {
@@ -2096,11 +2097,10 @@
           "code": "特教班學生機",
           "teacher": false,
           "battery": 1,
-          "reportedAt": "2026-10-19T18:10:43Z",
+          "reportedAt": "2026-10-20T02:10:43.575Z",
           "flags": []
         }
       ]
     }
-  ],
-  "note": "資料為 Jamf 匯出快照，非即時。"
+  ]
 }
