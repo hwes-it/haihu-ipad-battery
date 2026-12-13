@@ -1,0 +1,84 @@
+{
+  "_說明": "海湖國小版：學校名稱、分車規則、判斷門檻。分車依海湖 Jamf 裝置名稱規則（見 scripts/fetch_jamf.py classify）。",
+  "school": {
+    "shortName": "海湖國小",
+    "fullName": "桃園市蘆竹區海湖國民小學",
+    "team": "資訊組"
+  },
+  "thresholds": {
+    "low": 50,
+    "critical": 20,
+    "nightFull": 80,
+    "staleHours": 72
+  },
+  "night": {
+    "start": "00:00",
+    "end": "07:30"
+  },
+  "utcOffsetHours": 8,
+  "historyDays": 14,
+  "_carts說明": "prefix 是海湖車號代號：A、B 車裝置名有橫線（A-01、B-01），C–J 車無橫線（C01…J01），T 老師機（T01-姓名），S 備用機（114備01、C-04 類）。kind：student 列入待檢查與推播，teacher 只顯示（待檢查可勾選包含），spare 只顯示、不列入待檢查推播。",
+  "carts": [
+    {
+      "prefix": "A",
+      "label": "A 車（五年甲班）",
+      "kind": "student"
+    },
+    {
+      "prefix": "B",
+      "label": "B 車（五年乙班）",
+      "kind": "student"
+    },
+    {
+      "prefix": "C",
+      "label": "C 車（六年甲班）",
+      "kind": "student"
+    },
+    {
+      "prefix": "D",
+      "label": "D 車（六年乙班）",
+      "kind": "student"
+    },
+    {
+      "prefix": "E",
+      "label": "E 車（六年丙班）",
+      "kind": "student"
+    },
+    {
+      "prefix": "F",
+      "label": "F 車（四年甲班）",
+      "kind": "student"
+    },
+    {
+      "prefix": "G",
+      "label": "G 車（四年乙班）",
+      "kind": "student"
+    },
+    {
+      "prefix": "H",
+      "label": "H 車（四年丙班）",
+      "kind": "student"
+    },
+    {
+      "prefix": "I",
+      "label": "I 車（三年甲班）",
+      "kind": "student"
+    },
+    {
+      "prefix": "J",
+      "label": "J 車（三年乙班）",
+      "kind": "student"
+    },
+    {
+      "prefix": "T",
+      "label": "老師機",
+      "kind": "teacher"
+    },
+    {
+      "prefix": "S",
+      "label": "備用機",
+      "kind": "spare"
+    }
+  ],
+  "otherLabel": "其他"
+}
