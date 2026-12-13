@@ -18,6 +18,8 @@ jobs:
           JAMF_BASE_URL: ${{ secrets.JAMF_BASE_URL }}
           JAMF_CLIENT_ID: ${{ secrets.JAMF_CLIENT_ID }}
           JAMF_CLIENT_SECRET: ${{ secrets.JAMF_CLIENT_SECRET }}
+          JAMF_USER: ${{ secrets.JAMF_USER }}
+          JAMF_PASSWORD: ${{ secrets.JAMF_PASSWORD }}
         run: python3 update_battery.py
       - name: 有變化才提交
         run: |
