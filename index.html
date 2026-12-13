@@ -17,7 +17,7 @@ main{padding:0 5vw 40px;display:grid;grid-template-columns:repeat(auto-fill,minm
 .cart h2{margin:0 0 4px;font-size:23px}.meta{color:#567;font-size:14px;margin-bottom:12px}
 .tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px}
 .tile{border-radius:12px;padding:7px 2px;text-align:center;font-size:13px;line-height:1.25}
-.tile b{font-size:17px;display:block}.ok{background:#dff5e3}.mid{background:#fff3cf}.low{background:#ffe1c2}.crit{background:#ffd6d6}.none{background:#e8ecf1;color:#789}.stale{outline:2px dashed #8a5a00;outline-offset:-2px}
+.tile b{font-size:17px;display:block}.ok{background:#dff5e3}.mid{background:#fff3cf}.low{background:#ffe1c2}.crit{background:#ffd6d6}.none{background:#e8ecf1;color:#789}.stale{background:#e5e7eb!important;color:#6b7280;outline:2px dashed #6b7280;outline-offset:-2px}.lost{display:inline-block;background:#6b7280;color:#fff;border-radius:999px;padding:0 8px;font-size:12px;font-weight:700;line-height:1.6}
 footer{color:#dceeff;padding:0 5vw 34px;font-size:14px}
 #morning{display:none;position:fixed;inset:0;background:#06284d;color:#fff;padding:4vh 5vw;overflow:auto;z-index:9}
 #morning h1{font-size:clamp(34px,5vw,64px)}#morning.row{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.25);padding:14px 4px;font-size:clamp(20px,2.6vw,34px)}
@@ -26,7 +26,7 @@ footer{color:#dceeff;padding:0 5vw 34px;font-size:14px}
 .legend b{font-size:17px;margin-right:2px}
 .legend span{border-radius:999px;padding:7px 14px;font-size:15px;font-weight:700}
 .legend .crit{color:#8b0000}.legend .low{color:#8a4b00}.legend .mid{color:#7a5b00}.legend .ok{color:#14532d}
-.legend .stalechip{background:#fff;outline:2px dashed #8a5a00;outline-offset:-2px;color:#8a5a00}
+.legend .stalechip{background:#e5e7eb;outline:2px dashed #6b7280;outline-offset:-2px;color:#4b5563}
 @media(max-width:560px){main{grid-template-columns:1fr}.stat{min-width:calc(50% - 8px)}}
 </style></head><body>
 <header><h1>🔋 海湖國小 iPad 電量檢視</h1>
@@ -44,7 +44,7 @@ footer{color:#dceeff;padding:0 5vw 34px;font-size:14px}
 <span class="low">🟠 橘色 21–50% 低電量，要充電</span>
 <span class="mid">🟡 黃色 51–79% 還可以，記得插好線</span>
 <span class="ok">🟢 綠色 ≥80% 充足</span>
-<span class="stalechip">虛線框 超過 72 小時沒回報，檢查是否關機或沒插電</span>
+<span class="stalechip">⬜ 灰色虛線框＋「失聯」超過 72 小時沒回報，檢查是否關機或沒插電</span>
 </div>
 <main id="main"></main>
 <section style="margin:0 5vw 18px;background:rgba(255,255,255,.96);border-radius:22px;padding:20px 24px;box-shadow:0 10px 28px rgba(0,0,0,.2)">
@@ -73,7 +73,7 @@ const ds=c.devices.filter(show);if(!ds.length)return'';
 const h=c.devices.filter(d=>d.battery!=null),avg=h.length?Math.round(h.reduce((a,d)=>a+d.battery,0)/h.length):'—';
 const l=h.filter(d=>d.battery<=50).length;
 const col=cartColor(c);return `<section class="cart" style="border-top:10px solid ${col};background:linear-gradient(180deg,${col}1f,#ffffff 130px)"><h2 style="color:${col}"><span style="display:inline-block;width:16px;height:16px;border-radius:5px;background:${col};margin-right:8px"></span>${c.label}</h2><div class="meta">${c.devices.length} 台・平均 ${avg}%・低電量 ${l} 台</div><div class="tiles">`+
-ds.map(d=>`<div class="tile ${cls(d)} ${stale(d)?'stale':''}" title="${d.code} 最後回報 ${fmt(d.reportedAt)}">${d.code}<b>${d.battery==null?'—':d.battery+'%'}</b></div>`).join('')+'</div></section>'}).join('');
+ds.map(d=>`<div class="tile ${cls(d)} ${stale(d)?'stale':''}" title="${d.code} 最後回報 ${fmt(d.reportedAt)}">${d.code}<b>${d.battery==null?'—':d.battery+'%'}</b>${stale(d)?'<span class="lost">失聯</span>':''}</div>`).join('')+'</div></section>'}).join('');
 }
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{FILTER=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x==b));render()});
 function lineText(){
