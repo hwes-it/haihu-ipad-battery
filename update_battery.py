@@ -88,6 +88,10 @@ def fetch_devices(base, client_id, client_secret):
     return devices
 
 def main():
+    if not all(os.environ.get(k) for k in
+               ("JAMF_BASE_URL","JAMF_CLIENT_ID","JAMF_CLIENT_SECRET")):
+        print("Jamf Secrets 尚未設定，跳過本次自動更新（網站維持手動匯入資料）")
+        return 0
     base = os.environ["JAMF_BASE_URL"].rstrip("/")
     devices = fetch_devices(base, os.environ["JAMF_CLIENT_ID"],
                             os.environ["JAMF_CLIENT_SECRET"])
