@@ -6,7 +6,7 @@
   const REFRESH_MS = 5 * 60 * 1000;
   // 每 30 分鐘抓一次；保留排程與發布延遲空間，超過 70 分鐘才提醒「可能延遲」
   const STALE_DATA_MIN = 70;
-  const APP_VERSION = '1.11.2'; // 改版時同步改 sw.js、version.json、index.html 的 ?v=
+  const APP_VERSION = '1.11.3'; // 改版時同步改 sw.js、version.json、index.html 的 ?v=
   const FLAG = {
     critical: { t: '電量危險', c: 'var(--crit)' },
     low: { t: '電量偏低', c: 'var(--low)' },
@@ -46,11 +46,12 @@
   }
   // 格號：名稱最後是「數字-數字」時（例：TEA-1-30）顯示 1-30，避免幾台都顯示成 30 分不出來
   const slotNo = (d) => {
+    if (d.kind === 'teacher') return d.name; // 海湖老師機直接顯示編號＋姓名（如 T01-依琦）
     if (d.slot == null) return '—';
     const m = /(?:^|[-_])(\d+)[-_](\d+)$/.exec(d.name || '');
     return m && Number(m[2]) === d.slot ? `${Number(m[1])}-${String(d.slot).padStart(2, '0')}` : String(d.slot).padStart(2, '0');
   };
-  const where = (d) => d.kind === 'other' ? d.name : `${d.cartLabel}${d.slot != null ? ` ${slotNo(d)} 號` : ''}`;
+  const where = (d) => (d.kind === 'other' || d.kind === 'teacher') ? d.name : `${d.cartLabel}${d.slot != null ? ` ${slotNo(d)} 號` : ''}`;
   const doneKey = (d) => `${d.id}@${d.reportedAt}`;
   const isDone = (d) => !!done[doneKey(d)];
   // 待檢查卡片：電量還夠、只是半夜沒充飽的，改用紫色（跟「半夜沒充飽」標籤同色），避免綠色被誤會成沒問題
@@ -232,7 +233,7 @@
     return `<div class="stale-item ${tier ? tier.cls : ''}"><button class="stale-open" data-id="${esc(d.id)}" type="button" title="${esc(d.name)}：查看詳情"><b>${esc(title)}<span>${d.battery ?? '?'}%</span></b><small>${timeText}</small>${tier ? `<em>⚠ ${tier.t}</em>` : ''}</button>${url
       ? `<a class="stale-jamf" href="${esc(url)}" target="_blank" rel="noopener noreferrer" title="到 Jamf 排查這台（另開分頁）" aria-label="到 Jamf 排查 ${esc(where(d))}（另開分頁）"><span aria-hidden="true">🔧</span>Jamf</a>` : ''}</div>`;
   }
-  const shortNo = (d) => (d.kind === 'other' ? d.name : `${slotNo(d)} 號`);
+  const shortNo = (d) => ((d.kind === 'other' || d.kind === 'teacher') ? d.name : `${slotNo(d)} 號`);
   const contactText = (d) => (d.contactAt ? `${ago(d.contactAt)}連線` : '從未連線');
 
   // 超過 1 個月沒連線的另外拉到最上面，最久的排前面
