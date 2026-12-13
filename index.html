@@ -72,7 +72,7 @@ $('#main').innerHTML=DATA.carts.map(c=>{
 const ds=c.devices.filter(show);if(!ds.length)return'';
 const h=c.devices.filter(d=>d.battery!=null),avg=h.length?Math.round(h.reduce((a,d)=>a+d.battery,0)/h.length):'—';
 const l=h.filter(d=>d.battery<=50).length;
-const col=cartColor(c);return `<section class="cart" style="border-top:10px solid ${col};background:linear-gradient(180deg,${col}1f,#ffffff 130px)"><h2 style="color:${col}"><span style="display:inline-block;width:16px;height:16px;border-radius:5px;background:${col};margin-right:8px"></span>${c.label}</h2><div class="meta">${c.devices.length} 台・平均 ${avg}%・低電量 ${l} 台</div><div class="tiles">`+
+const col=cartColor(c);return `<section class="cart" style="border:2px solid ${col}55;border-top:10px solid ${col};background:${col}17"><h2 style="color:${col}"><span style="display:inline-block;width:16px;height:16px;border-radius:5px;background:${col};margin-right:8px"></span>${c.label}</h2><div class="meta">${c.devices.length} 台・平均 ${avg}%・低電量 ${l} 台</div><div class="tiles">`+
 ds.map(d=>`<div class="tile ${cls(d)} ${stale(d)?'stale':''}" title="${d.code} 最後回報 ${fmt(d.reportedAt)}">${d.code}<b>${d.battery==null?'—':d.battery+'%'}</b>${stale(d)?'<span class="lost">失聯</span>':''}</div>`).join('')+'</div></section>'}).join('');
 }
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{FILTER=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x==b));render()});
