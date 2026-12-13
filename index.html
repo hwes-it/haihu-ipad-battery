@@ -72,7 +72,7 @@ $('#main').innerHTML=DATA.carts.map(c=>{
 const ds=c.devices.filter(show);if(!ds.length)return'';
 const h=c.devices.filter(d=>d.battery!=null),avg=h.length?Math.round(h.reduce((a,d)=>a+d.battery,0)/h.length):'—';
 const l=h.filter(d=>d.battery<=50).length;
-const col=cartColor(c);return `<section class="cart" style="border:2px solid ${col}55;border-top:10px solid ${col};background:linear-gradient(${col}26,${col}26),#ffffff"><h2 style="color:${col}"><span style="display:inline-block;width:16px;height:16px;border-radius:5px;background:${col};margin-right:8px"></span>${c.label}</h2><div class="meta">${c.devices.length} 台・平均 ${avg}%・低電量 ${l} 台</div><div class="tiles">`+
+return `<section class="cart"><h2>${c.label}</h2><div class="meta">${c.devices.length} 台・平均 ${avg}%・低電量 ${l} 台</div><div class="tiles">`+
 ds.map(d=>`<div class="tile ${cls(d)} ${stale(d)?'stale':''}" title="${d.code} 最後回報 ${fmt(d.reportedAt)}">${d.code}<b>${d.battery==null?'—':d.battery+'%'}</b>${stale(d)?'<span class="lost">失聯</span>':''}</div>`).join('')+'</div></section>'}).join('');
 }
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{FILTER=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x==b));render()});
@@ -86,7 +86,7 @@ $('#copyBtn').onclick=async()=>{await navigator.clipboard.writeText(lineText());
 $('#morningBtn').onclick=()=>{
 const rows=DATA.carts.map(c=>{const h=c.devices.filter(d=>d.battery!=null),l=h.filter(d=>d.battery<=50).length;
 const avg=h.length?Math.round(h.reduce((a,d)=>a+d.battery,0)/h.length):'—';
-return `<div class="row" style="border-left:12px solid ${cartColor(c)}"><span>${c.label}</span><span>平均 ${avg}%　低電量 ${l} 台</span></div>`}).join('');
+return `<div class="row"><span>${c.label}</span><span>平均 ${avg}%　低電量 ${l} 台</span></div>`}).join('');
 const m=$('#morning');m.innerHTML=`<h1>🔋 iPad 充電情形</h1><p style="font-size:22px">資料時間 ${fmt(DATA.generatedAt)}（每 30 分鐘自動更新）・再麻煩各班老師協助檢查充電線是否插好</p>${rows}<button onclick="document.getElementById('morning').style.display='none'">關閉展示</button>`;
 m.style.display='block';if(m.requestFullscreen)m.requestFullscreen().catch(()=>{});
 };
