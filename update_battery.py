@@ -6,7 +6,7 @@
   JAMF_CLIENT_ID / JAMF_CLIENT_SECRET  Jamf API Client（唯讀角色）
 不要把憑證寫進程式或 repo。
 """
-import json, os, re, sys, urllib.parse, urllib.request
+import base64, json, os, re, sys, urllib.parse, urllib.request
 from datetime import datetime, timezone
 
 CARTS = [("A","A 車（五年甲班）",21),("B","B 車（五年乙班）",24),
@@ -60,14 +60,25 @@ def transform(devices):
             "note":"Jamf API 自動更新；電量為裝置最後回報值，非即時。",
             "carts":carts}
 
-def fetch_devices(base, client_id, client_secret):
-    token_req = urllib.request.Request(
-        base + "/api/oauth/token",
-        data=urllib.parse.urlencode({"grant_type":"client_credentials",
-            "client_id":client_id,"client_secret":client_secret}).encode(),
-        headers={"Content-Type":"application/x-www-form-urlencoded"})
-    with urllib.request.urlopen(token_req, timeout=60) as r:
-        token = json.load(r)["access_token"]
+def fetch_devices(base):
+    # 優先用唯讀 API Client；沒有時改用 Jamf 管理帳號密碼（阿凱老師原版做法，
+    # 不需要 API Roles 權限，帳號有 Read Mobile Devices 即可）
+    if os.environ.get("JAMF_CLIENT_ID") and os.environ.get("JAMF_CLIENT_SECRET"):
+        token_req = urllib.request.Request(
+            base + "/api/oauth/token",
+            data=urllib.parse.urlencode({"grant_type":"client_credentials",
+                "client_id":os.environ["JAMF_CLIENT_ID"],
+                "client_secret":os.environ["JAMF_CLIENT_SECRET"]}).encode(),
+            headers={"Content-Type":"application/x-www-form-urlencoded"})
+        with urllib.request.urlopen(token_req, timeout=60) as r:
+            token = json.load(r)["access_token"]
+    else:
+        basic = base64.b64encode(
+            f'{os.environ["JAMF_USER"]}:{os.environ["JAMF_PASSWORD"]}'.encode()).decode()
+        token_req = urllib.request.Request(base + "/api/v1/auth/token", method="POST",
+            headers={"Authorization":"Basic " + basic, "Accept":"application/json"})
+        with urllib.request.urlopen(token_req, timeout=60) as r:
+            token = json.load(r)["token"]
     devices, page = [], 0
     while True:
         q = urllib.parse.urlencode({"page":page,"page-size":200,
@@ -88,13 +99,13 @@ def fetch_devices(base, client_id, client_secret):
     return devices
 
 def main():
-    if not all(os.environ.get(k) for k in
-               ("JAMF_BASE_URL","JAMF_CLIENT_ID","JAMF_CLIENT_SECRET")):
+    has_client = os.environ.get("JAMF_CLIENT_ID") and os.environ.get("JAMF_CLIENT_SECRET")
+    has_account = os.environ.get("JAMF_USER") and os.environ.get("JAMF_PASSWORD")
+    if not os.environ.get("JAMF_BASE_URL") or not (has_client or has_account):
         print("Jamf Secrets 尚未設定，跳過本次自動更新（網站維持手動匯入資料）")
         return 0
     base = os.environ["JAMF_BASE_URL"].rstrip("/")
-    devices = fetch_devices(base, os.environ["JAMF_CLIENT_ID"],
-                            os.environ["JAMF_CLIENT_SECRET"])
+    devices = fetch_devices(base)
     if len(devices) < 100:
         print(f"只抓到 {len(devices)} 台，疑似異常，不覆寫 data.json", file=sys.stderr)
         return 1
