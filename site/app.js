@@ -193,7 +193,7 @@
       const overdue = list.filter((d) => overdueTier(d)).length;
       const teachersOnly = list.every((d) => d.kind === 'teacher');
       const tint = cartTint(k);
-      return `<div class="cart pixel-cart ${teachersOnly ? 'teacher-cart' : ''}" style="border:2px solid ${tint}55;border-top:8px solid ${tint};background:linear-gradient(${tint}1c,${tint}1c),#ffffff"><div class="cart-head pixel-cart-head"><div><span class="pixel-caption">充電車</span><h3 style="color:${tint}">${esc(k)}</h3></div>
+      return `<div class="cart pixel-cart ${teachersOnly ? 'teacher-cart' : ''}" style="border:2px solid ${tint}55;border-top:8px solid ${tint};background:linear-gradient(${tint}1c,${tint}1c),#ffffff"><div class="cart-head pixel-cart-head"><div><span class="pixel-caption">充電車</span><h3 style="display:inline-block;background:${tint};color:#fff;font-size:1.35rem;font-weight:900;letter-spacing:.02em;padding:.18em .55em;border-radius:.45em;box-shadow:0 2px 6px ${tint}66">${esc(k)}</h3></div>
         <button class="btn-ghost cart-line-btn" type="button" data-line-cart="${esc(k)}" title="複製${esc(k)}的 LINE 提醒文案">📋 本班 LINE 文案</button><span class="sum">${list.length} 台${bad ? `・<b>${bad} 台要注意</b>` : (stale || unknown ? '' : '・正常')}${stale ? `・${stale} 台電量過期` : ''}${overdue ? `・<b class="sum-overdue">${overdue} 台逾 1 個月</b>` : ''}${unknown ? `・${unknown} 台電量未知` : ''}</span></div>
         <div class="slots">${list.map((d) => {
           const old = d.flags.includes('stale');
