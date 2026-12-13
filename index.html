@@ -25,7 +25,7 @@ footer{color:#dceeff;padding:0 5vw 34px;font-size:14px}
 @media(max-width:560px){main{grid-template-columns:1fr}.stat{min-width:calc(50% - 8px)}}
 </style></head><body>
 <header><h1>🔋 海湖國小 iPad 電量檢視</h1>
-<div class="sub">資料時間：<b id="when">載入中…</b><span class="warn">Jamf 匯出快照，非即時電量</span></div></header>
+<div class="sub">資料時間：<b id="when">載入中…</b><span class="warn">每 30 分鐘自動更新・電量為裝置最後回報值</span></div></header>
 <section class="stats" id="stats"></section>
 <div class="bar">
 <button data-f="all" class="on">全部</button><button data-f="low">低電量 ≤50%</button>
@@ -37,7 +37,7 @@ footer{color:#dceeff;padding:0 5vw 34px;font-size:14px}
 <main id="main"></main>
 <section style="margin:0 5vw 18px;background:rgba(255,255,255,.96);border-radius:22px;padding:20px 24px;box-shadow:0 10px 28px rgba(0,0,0,.2)">
 <h2 style="margin:0 0 8px;font-size:23px">這個監控站怎麼運作？</h2>
-<p style="margin:0;font-size:17px;line-height:1.7">每 30 分鐘自動抓一次：系統以唯讀 API 自動向 Jamf 讀取全校平板的最新電量與最後回報時間，照充電車分組顯示，不用再每天手動登入查。電量為裝置最後一次回報值，沒開機或沒連網的平板不會即時變動，頁面會標示資料時間與久未回報裝置。</p>
+<p style="margin:0;font-size:17px;line-height:1.7">每 30 分鐘自動抓一次：系統自動登入 Jamf，讀取全校平板的最新電量與最後回報時間，照充電車分組顯示，不用再每天手動登入查。電量為裝置最後一次回報值，沒開機或沒連網的平板不會即時變動，頁面會標示資料時間與久未回報裝置。</p>
 </section>
 <footer>虛線框＝超過 72 小時未回報（以資料時間計算），可能沒插電或關機。更新方式：由資訊組長從 Jamf 進階搜尋匯出 CSV 後更新 data.json；上方「更新資料」可在本機先預覽新 CSV，不會上傳。</footer>
 <div id="morning"></div>
@@ -48,6 +48,8 @@ const fmt=t=>t?new Date(t).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12
 function cls(d){if(d.battery==null)return'none';if(d.battery<=20)return'crit';if(d.battery<=50)return'low';if(d.battery<80)return'mid';return'ok'}
 function stale(d){return d.reportedAt&&DATA.generatedAt&&(new Date(DATA.generatedAt)-new Date(d.reportedAt))>72*3600e3}
 function show(d){return FILTER=='all'||(FILTER=='low'&&d.battery!=null&&d.battery<=50)||(FILTER=='crit'&&d.battery!=null&&d.battery<=20)||(FILTER=='stale'&&stale(d))}
+const CART_COLORS={A:'#d94f30',B:'#e8871e',C:'#6a4c93',D:'#4361ee',E:'#b5179e',F:'#118ab2',G:'#0a9396',H:'#457b9d',I:'#2a9d6e',J:'#7fb069',T:'#8d6e63',S:'#607d8b',X:'#78909c'};
+const cartColor=c=>CART_COLORS[c.key]||CART_COLORS[(c.label||'')[0]]||'#0a7d7a';
 function render(){
 $('#when').textContent=fmt(DATA.generatedAt);
 const all=DATA.carts.flatMap(c=>c.devices),has=all.filter(d=>d.battery!=null);
@@ -58,7 +60,7 @@ $('#main').innerHTML=DATA.carts.map(c=>{
 const ds=c.devices.filter(show);if(!ds.length)return'';
 const h=c.devices.filter(d=>d.battery!=null),avg=h.length?Math.round(h.reduce((a,d)=>a+d.battery,0)/h.length):'—';
 const l=h.filter(d=>d.battery<=50).length;
-return `<section class="cart"><h2>${c.label}</h2><div class="meta">${c.devices.length} 台・平均 ${avg}%・低電量 ${l} 台</div><div class="tiles">`+
+const col=cartColor(c);return `<section class="cart" style="border-top:10px solid ${col};background:linear-gradient(180deg,${col}1f,#ffffff 130px)"><h2 style="color:${col}"><span style="display:inline-block;width:16px;height:16px;border-radius:5px;background:${col};margin-right:8px"></span>${c.label}</h2><div class="meta">${c.devices.length} 台・平均 ${avg}%・低電量 ${l} 台</div><div class="tiles">`+
 ds.map(d=>`<div class="tile ${cls(d)} ${stale(d)?'stale':''}" title="${d.code} 最後回報 ${fmt(d.reportedAt)}">${d.code}<b>${d.battery==null?'—':d.battery+'%'}</b></div>`).join('')+'</div></section>'}).join('');
 }
 document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{FILTER=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x==b));render()});
@@ -72,8 +74,8 @@ $('#copyBtn').onclick=async()=>{await navigator.clipboard.writeText(lineText());
 $('#morningBtn').onclick=()=>{
 const rows=DATA.carts.map(c=>{const h=c.devices.filter(d=>d.battery!=null),l=h.filter(d=>d.battery<=50).length;
 const avg=h.length?Math.round(h.reduce((a,d)=>a+d.battery,0)/h.length):'—';
-return `<div class="row"><span>${c.label}</span><span>平均 ${avg}%　低電量 ${l} 台</span></div>`}).join('');
-const m=$('#morning');m.innerHTML=`<h1>🔋 iPad 充電情形</h1><p style="font-size:22px">資料時間 ${fmt(DATA.generatedAt)}（快照，非即時）・再麻煩各班老師協助檢查充電線是否插好</p>${rows}<button onclick="document.getElementById('morning').style.display='none'">關閉展示</button>`;
+return `<div class="row" style="border-left:12px solid ${cartColor(c)}"><span>${c.label}</span><span>平均 ${avg}%　低電量 ${l} 台</span></div>`}).join('');
+const m=$('#morning');m.innerHTML=`<h1>🔋 iPad 充電情形</h1><p style="font-size:22px">資料時間 ${fmt(DATA.generatedAt)}（每 30 分鐘自動更新）・再麻煩各班老師協助檢查充電線是否插好</p>${rows}<button onclick="document.getElementById('morning').style.display='none'">關閉展示</button>`;
 m.style.display='block';if(m.requestFullscreen)m.requestFullscreen().catch(()=>{});
 };
 // 本機 CSV 預覽（不 上傳）：認 Jamf 欄名，套海湖命名規則
