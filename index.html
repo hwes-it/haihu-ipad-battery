@@ -22,6 +22,11 @@ footer{color:#dceeff;padding:0 5vw 34px;font-size:14px}
 #morning{display:none;position:fixed;inset:0;background:#06284d;color:#fff;padding:4vh 5vw;overflow:auto;z-index:9}
 #morning h1{font-size:clamp(34px,5vw,64px)}#morning.row{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.25);padding:14px 4px;font-size:clamp(20px,2.6vw,34px)}
 #morning button{margin-top:22px}
+.legend{margin:0 5vw 18px;background:rgba(255,255,255,.96);border-radius:18px;padding:14px 18px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;box-shadow:0 10px 28px rgba(0,0,0,.2)}
+.legend b{font-size:17px;margin-right:2px}
+.legend span{border-radius:999px;padding:7px 14px;font-size:15px;font-weight:700}
+.legend .crit{color:#8b0000}.legend .low{color:#8a4b00}.legend .mid{color:#7a5b00}.legend .ok{color:#14532d}
+.legend .stalechip{background:#fff;outline:2px dashed #8a5a00;outline-offset:-2px;color:#8a5a00}
 @media(max-width:560px){main{grid-template-columns:1fr}.stat{min-width:calc(50% - 8px)}}
 </style></head><body>
 <header><h1>🔋 海湖國小 iPad 電量檢視</h1>
@@ -33,6 +38,13 @@ footer{color:#dceeff;padding:0 5vw 34px;font-size:14px}
 <button class="act" id="copyBtn">📋 複製 LINE 提醒文案</button>
 <button class="act" id="morningBtn">🖥️ 晨會展示</button>
 <label style="color:#fff;font-weight:700">更新資料：<input type="file" id="csv" accept=".csv,text/csv"></label>
+</div>
+<div class="legend"><b>🔋 電量顏色怎麼看：</b>
+<span class="crit">🔴 紅色 ≤20% 危急，快沒電了</span>
+<span class="low">🟠 橘色 21–50% 低電量，要充電</span>
+<span class="mid">🟡 黃色 51–79% 還可以，記得插好線</span>
+<span class="ok">🟢 綠色 ≥80% 充足</span>
+<span class="stalechip">虛線框 超過 72 小時沒回報，檢查是否關機或沒插電</span>
 </div>
 <main id="main"></main>
 <section style="margin:0 5vw 18px;background:rgba(255,255,255,.96);border-radius:22px;padding:20px 24px;box-shadow:0 10px 28px rgba(0,0,0,.2)">
