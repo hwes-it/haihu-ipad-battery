@@ -1,0 +1,28 @@
+name: 自動更新 iPad 電量
+on:
+  schedule:
+    - cron: "*/30 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 從 Jamf API 抓電量
+        env:
+          JAMF_BASE_URL: ${{ secrets.JAMF_BASE_URL }}
+          JAMF_CLIENT_ID: ${{ secrets.JAMF_CLIENT_ID }}
+          JAMF_CLIENT_SECRET: ${{ secrets.JAMF_CLIENT_SECRET }}
+        run: python3 update_battery.py
+      - name: 有變化才提交
+        run: |
+          git config user.name "haihu-battery-bot"
+          git config user.email "actions@github.com"
+          git add data.json
+          git diff --cached --quiet || git commit -m "自動更新 iPad 電量"
+          git push
