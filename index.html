@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>海湖國小 iPad 電量檢視</title>
+<style>
+*{box-sizing:border-box}body{margin:0;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;background:linear-gradient(160deg,#0b2a5b,#0e5a8a 55%,#0a7d7a);color:#123;min-height:100vh}
+header{color:#fff;padding:28px 5vw 8px}h1{margin:0;font-size:clamp(28px,4vw,46px)}
+.sub{opacity:.92;margin-top:8px;font-size:17px}.warn{display:inline-block;background:#ffb020;color:#4a2c00;font-weight:700;border-radius:999px;padding:5px 14px;margin-left:10px}
+.stats{display:flex;gap:14px;flex-wrap:wrap;padding:18px 5vw}
+.stat{background:rgba(255,255,255,.96);border-radius:18px;padding:14px 22px;min-width:150px;box-shadow:0 8px 24px rgba(0,0,0,.18)}
+.stat b{font-size:34px;display:block}.stat span{color:#567}
+.bar{display:flex;gap:10px;flex-wrap:wrap;padding:0 5vw 16px;align-items:center}
+button{border:0;border-radius:999px;padding:10px 18px;font-size:16px;font-weight:700;cursor:pointer;background:#fff;color:#0b4a7a}
+button.on{background:#ffb020;color:#4a2c00}button.act{background:#0a7d7a;color:#fff}
+main{padding:0 5vw 40px;display:grid;grid-template-columns:repeat(auto-fill,minmax(340px,1fr));gap:18px}
+.cart{background:rgba(255,255,255,.97);border-radius:22px;padding:18px;box-shadow:0 10px 28px rgba(0,0,0,.2)}
+.cart h2{margin:0 0 4px;font-size:23px}.meta{color:#567;font-size:14px;margin-bottom:12px}
+.tiles{display:grid;grid-template-columns:repeat(auto-fill,minmax(64px,1fr));gap:8px}
+.tile{border-radius:12px;padding:7px 2px;text-align:center;font-size:13px;line-height:1.25}
+.tile b{font-size:17px;display:block}.ok{background:#dff5e3}.mid{background:#fff3cf}.low{background:#ffe1c2}.crit{background:#ffd6d6}.none{background:#e8ecf1;color:#789}.stale{outline:2px dashed #8a5a00;outline-offset:-2px}
+footer{color:#dceeff;padding:0 5vw 34px;font-size:14px}
+#morning{display:none;position:fixed;inset:0;background:#06284d;color:#fff;padding:4vh 5vw;overflow:auto;z-index:9}
+#morning h1{font-size:clamp(34px,5vw,64px)}#morning.row{display:flex;justify-content:space-between;border-bottom:1px solid rgba(255,255,255,.25);padding:14px 4px;font-size:clamp(20px,2.6vw,34px)}
+#morning button{margin-top:22px}
+@media(max-width:560px){main{grid-template-columns:1fr}.stat{min-width:calc(50% - 8px)}}
+</style></head><body>
+<header><h1>🔋 海湖國小 iPad 電量檢視</h1>
+<div class="sub">資料時間：<b id="when">載入中…</b><span class="warn">Jamf 匯出快照，非即時電量</span></div></header>
+<section class="stats" id="stats"></section>
+<div class="bar">
+<button data-f="all" class="on">全部</button><button data-f="low">低電量 ≤50%</button>
+<button data-f="crit">危急 ≤20%</button><button data-f="stale">久未回報</button>
+<button class="act" id="copyBtn">📋 複製 LINE 提醒文案</button>
+<button class="act" id="morningBtn">🖥️ 晨會展示</button>
+<label style="color:#fff;font-weight:700">更新資料：<input type="file" id="csv" accept=".csv,text/csv"></label>
+</div>
+<main id="main"></main>
+<footer>虛線框＝超過 72 小時未回報（以資料時間計算），可能沒插電或關機。更新方式：由資訊組長從 Jamf 進階搜尋匯出 CSV 後更新 data.json；上方「更新資料」可在本機先預覽新 CSV，不會上傳。</footer>
+<div id="morning"></div>
+<script>
+let DATA=null,FILTER='all';
+const $=s=>document.querySelector(s);
+const fmt=t=>t?new Date(t).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false}):'—';
+function cls(d){if(d.battery==null)return'none';if(d.battery<=20)return'crit';if(d.battery<=50)return'low';if(d.battery<80)return'mid';return'ok'}
+function stale(d){return d.reportedAt&&DATA.generatedAt&&(new Date(DATA.generatedAt)-new Date(d.reportedAt))>72*3600e3}
+function show(d){return FILTER=='all'||(FILTER=='low'&&d.battery!=null&&d.battery<=50)||(FILTER=='crit'&&d.battery!=null&&d.battery<=20)||(FILTER=='stale'&&stale(d))}
+function render(){
+$('#when').textContent=fmt(DATA.generatedAt);
+const all=DATA.carts.flatMap(c=>c.devices),has=all.filter(d=>d.battery!=null);
+const low=has.filter(d=>d.battery<=50),crit=has.filter(d=>d.battery<=20),st=all.filter(stale);
+$('#stats').innerHTML=[[has.length,'台有電量資料'],[low.length,'台低電量 ≤50%'],[crit.length,'台危急 ≤20%'],[st.length,'台久未回報']]
+.map(x=>`<div class="stat"><b>${x[0]}</b><span>${x[1]}</span></div>`).join('');
+$('#main').innerHTML=DATA.carts.map(c=>{
+const ds=c.devices.filter(show);if(!ds.length)return'';
+const h=c.devices.filter(d=>d.battery!=null),avg=h.length?Math.round(h.reduce((a,d)=>a+d.battery,0)/h.length):'—';
+const l=h.filter(d=>d.battery<=50).length;
+return `<section class="cart"><h2>${c.label}</h2><div class="meta">${c.devices.length} 台・平均 ${avg}%・低電量 ${l} 台</div><div class="tiles">`+
+ds.map(d=>`<div class="tile ${cls(d)} ${stale(d)?'stale':''}" title="${d.code} 最後回報 ${fmt(d.reportedAt)}">${d.code}<b>${d.battery==null?'—':d.battery+'%'}</b></div>`).join('')+'</div></section>'}).join('');
+}
+document.querySelectorAll('[data-f]').forEach(b=>b.onclick=()=>{FILTER=b.dataset.f;document.querySelectorAll('[data-f]').forEach(x=>x.classList.toggle('on',x==b));render()});
+function lineText(){
+const parts=[];
+for(const c of DATA.carts){const l=c.devices.filter(d=>d.battery!=null&&d.battery<=50);
+if(l.length)parts.push(`${c.label}：${l.map(d=>d.code+' '+d.battery+'%').join('、')}`)}
+return `資料時間 ${fmt(DATA.generatedAt)}\n再麻煩各班老師協助關心充電情形，提醒學生用完放回充電車時插好充電線，也請檢查充電線有沒有鬆脫，避免上課使用時沒電。\n目前低電量（≤50%）如下：\n${parts.join('\n')||'無'}\n另外有幾台長時間沒有回報，可能是沒插電或關機，再麻煩協助看看。謝謝老師們幫忙。`;
+}
+$('#copyBtn').onclick=async()=>{await navigator.clipboard.writeText(lineText());$('#copyBtn').textContent='✅ 已複製，貼到 LINE 即可'};
+$('#morningBtn').onclick=()=>{
+const rows=DATA.carts.map(c=>{const h=c.devices.filter(d=>d.battery!=null),l=h.filter(d=>d.battery<=50).length;
+const avg=h.length?Math.round(h.reduce((a,d)=>a+d.battery,0)/h.length):'—';
+return `<div class="row"><span>${c.label}</span><span>平均 ${avg}%　低電量 ${l} 台</span></div>`}).join('');
+const m=$('#morning');m.innerHTML=`<h1>🔋 iPad 充電情形</h1><p style="font-size:22px">資料時間 ${fmt(DATA.generatedAt)}（快照，非即時）・再麻煩各班老師協助檢查充電線是否插好</p>${rows}<button onclick="document.getElementById('morning').style.display='none'">關閉展示</button>`;
+m.style.display='block';if(m.requestFullscreen)m.requestFullscreen().catch(()=>{});
+};
+// 本機 CSV 預覽（不 上傳）：認 Jamf 欄名，套海湖命名規則
+$('#csv').onchange=async e=>{
+const f=e.target.files[0];if(!f)return;const text=await f.text();
+const lines=text.trim().split(/\r?\n/),head=lines[0].split(',').map(s=>s.trim().replace(/^"|"$/g,''));
+const idx=n=>head.findIndex(h=>n.some(k=>h.toLowerCase().includes(k)));
+const ni=head.findIndex(h=>/名稱|display name|device name/.test(h.toLowerCase())&&!/使用者|username/.test(h.toLowerCase()));
+const bi=idx(['battery level','電量']),ti=idx(['last inventory','last check','最後回報']);
+if(ni<0||bi<0){alert('找不到裝置名稱或電量欄，請確認是 Jamf 進階搜尋匯出的 CSV');return}
+const carts={};const labels={A:'A 車（五年甲班）',B:'B 車（五年乙班）',C:'C 車（六年甲班）',D:'D 車（六年乙班）',E:'E 車（六年丙班）',F:'F 車（四年甲班）',G:'G 車（四年乙班）',H:'H 車（四年丙班）',I:'I 車（三年甲班）',J:'J 車（三年乙班）',T:'老師機',S:'備用機',X:'其他'};
+const seen=new Set();
+for(const line of lines.slice(1)){const cols=line.split(',').map(s=>s.trim().replace(/^"|"$/g,''));
+let name=cols[ni];if(!name)continue;
+const bat=parseInt(cols[bi]);const rep=ti>=0&&cols[ti]?new Date(cols[ti]).toISOString():null;
+let key='X',code=name;const m=name.toUpperCase().replace(/ /g,'').match(/^([A-J])(-?)(\d{1,2})$/);
+if(m){const cart=m[1],hy=m[2],slot=+m[3];
+if((cart=='A'||cart=='B')==!!hy){key=cart;code=(cart=='A'||cart=='B')?`${cart}-${String(slot).padStart(2,'0')}`:`${cart}${String(slot).padStart(2,'0')}`}
+else key='S';
+}else if(/^T\d/i.test(name)){key='T';code=name}
+else if(name.includes('備'))key='S';
+if(seen.has(key+code))key='X';seen.add(key+code);
+(carts[key]=carts[key]||[]).push({code,battery:isNaN(bat)?null:bat,reportedAt:rep});
+}
+DATA={generatedAt:new Date().toISOString(),carts:Object.keys(labels).filter(k=>carts[k]).map(k=>({key:k,label:labels[k],devices:carts[k].sort((a,b)=>a.code.localeCompare(b.code))}))};
+render();alert('已在本機預覽新 CSV（未上傳、未公開）。要更新公開網站，請把 CSV 交給資訊組長更新。');
+};
+fetch('data.json').then(r=>r.json()).then(d=>{DATA=d;render()}).catch(()=>{$('#when').textContent='資料載入失敗'});
+</script></body></html>

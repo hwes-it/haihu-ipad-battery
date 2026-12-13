@@ -1,0 +1,2106 @@
+{
+  "generatedAt": "2026-12-11T15:29:13Z",
+  "thresholds": {
+    "low": 50,
+    "critical": 20,
+    "nightFull": 80,
+    "staleHours": 72
+  },
+  "carts": [
+    {
+      "key": "A",
+      "label": "A 車（五年甲班）",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "A-01",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:12:34Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "A-02",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:37:34Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "A-03",
+          "teacher": false,
+          "battery": 97,
+          "reportedAt": "2026-12-11T04:37:35Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "A-04",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T06:12:34Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "A-05",
+          "teacher": false,
+          "battery": 98,
+          "reportedAt": "2026-10-05T16:11:38Z",
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "A-06",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:12:34Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "A-07",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:42:34Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "A-08",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T18:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "A-09",
+          "teacher": false,
+          "battery": 9,
+          "reportedAt": "2026-10-20T19:00:43Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "A-10",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:47:34Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "A-11",
+          "teacher": false,
+          "battery": 97,
+          "reportedAt": "2026-12-10T20:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "A-12",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T18:07:34Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "A-13",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:52:34Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "A-14",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:47:34Z",
+          "flags": []
+        },
+        {
+          "slot": 15,
+          "code": "A-15",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:12:34Z",
+          "flags": []
+        },
+        {
+          "slot": 16,
+          "code": "A-16",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-09-09T21:47:34Z",
+          "flags": []
+        },
+        {
+          "slot": 17,
+          "code": "A-17",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T05:02:34Z",
+          "flags": []
+        },
+        {
+          "slot": 18,
+          "code": "A-18",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T05:02:34Z",
+          "flags": []
+        },
+        {
+          "slot": 19,
+          "code": "A-19",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T05:07:34Z",
+          "flags": []
+        },
+        {
+          "slot": 20,
+          "code": "A-20",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:12:34Z",
+          "flags": []
+        },
+        {
+          "slot": 21,
+          "code": "A-21",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T18:12:34Z",
+          "flags": []
+        },
+        {
+          "slot": 22,
+          "code": "A-22",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T05:07:34Z",
+          "flags": []
+        },
+        {
+          "slot": 23,
+          "code": "A-23",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:12:34Z",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "B",
+      "label": "B 車（五年乙班）",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "B-01",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T23:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "B-02",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T16:27:35Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "B-03",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T22:37:34Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "B-04",
+          "teacher": false,
+          "battery": 98,
+          "reportedAt": "2026-12-10T18:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "B-05",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:47:34Z",
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "B-06",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:52:36Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "B-07",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:52:34Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "B-08",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T05:12:34Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "B-09",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T20:32:50Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "B-10",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T05:27:34Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "B-11",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T22:02:34Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "B-12",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:52:34Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "B-13",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:47:34Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "B-14",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:57:34Z",
+          "flags": []
+        },
+        {
+          "slot": 15,
+          "code": "B-15",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 16,
+          "code": "B-16",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:57:34Z",
+          "flags": []
+        },
+        {
+          "slot": 17,
+          "code": "B-17",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:57:35Z",
+          "flags": []
+        },
+        {
+          "slot": 18,
+          "code": "B-18",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:57:34Z",
+          "flags": []
+        },
+        {
+          "slot": 19,
+          "code": "B-19",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:57:34Z",
+          "flags": []
+        },
+        {
+          "slot": 20,
+          "code": "B-20",
+          "teacher": false,
+          "battery": 73,
+          "reportedAt": "2026-12-11T01:52:35Z",
+          "flags": []
+        },
+        {
+          "slot": 21,
+          "code": "B-21",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T05:02:35Z",
+          "flags": []
+        },
+        {
+          "slot": 22,
+          "code": "B-22",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:52:34Z",
+          "flags": []
+        },
+        {
+          "slot": 23,
+          "code": "B-23",
+          "teacher": false,
+          "battery": 99,
+          "reportedAt": "2026-12-10T18:02:37Z",
+          "flags": []
+        },
+        {
+          "slot": 24,
+          "code": "B-24",
+          "teacher": false,
+          "battery": 24,
+          "reportedAt": "2026-10-03T23:31:49Z",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "C",
+      "label": "C 車（六年甲班）",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "C01",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:42:34Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "C02",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T06:12:34Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "C03",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T07:37:35Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "C04",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "C05",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:37:34Z",
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "C06",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:37:35Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "C07",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:17:35Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "C08",
+          "teacher": false,
+          "battery": 81,
+          "reportedAt": "2026-12-11T04:17:35Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "C09",
+          "teacher": false,
+          "battery": 60,
+          "reportedAt": "2026-12-10T20:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "C10",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T01:02:34Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "C11",
+          "teacher": false,
+          "battery": 86,
+          "reportedAt": "2026-12-11T06:07:34Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "C12",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:52:34Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "C13",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T06:22:35Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "C14",
+          "teacher": false,
+          "battery": 22,
+          "reportedAt": "2026-12-11T04:17:34Z",
+          "flags": []
+        },
+        {
+          "slot": 15,
+          "code": "C15",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T18:47:35Z",
+          "flags": []
+        },
+        {
+          "slot": 16,
+          "code": "C16",
+          "teacher": false,
+          "battery": 95,
+          "reportedAt": "2026-12-11T03:47:34Z",
+          "flags": []
+        },
+        {
+          "slot": 17,
+          "code": "C17",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T23:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 18,
+          "code": "C18",
+          "teacher": false,
+          "battery": 81,
+          "reportedAt": "2026-12-10T22:17:34Z",
+          "flags": []
+        },
+        {
+          "slot": 19,
+          "code": "C19",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:37:34Z",
+          "flags": []
+        },
+        {
+          "slot": 20,
+          "code": "C20",
+          "teacher": false,
+          "battery": 97,
+          "reportedAt": "2026-12-10T20:27:34Z",
+          "flags": []
+        },
+        {
+          "slot": 21,
+          "code": "C21",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-09T22:12:35Z",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "D",
+      "label": "D 車（六年乙班）",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "D01",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T05:07:35Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "D02",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:32:35Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "D03",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:07:35Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "D04",
+          "teacher": false,
+          "battery": 77,
+          "reportedAt": "2026-12-10T18:02:34Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "D05",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T01:37:35Z",
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "D06",
+          "teacher": false,
+          "battery": 95,
+          "reportedAt": "2026-12-11T06:47:43Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "D07",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T18:52:35Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "D08",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T08:27:34Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "D09",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:47:35Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "D10",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T23:17:35Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "D11",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T11:37:34Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "D12",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:47:35Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "D13",
+          "teacher": false,
+          "battery": 95,
+          "reportedAt": "2026-12-10T17:57:34Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "D14",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:57:34Z",
+          "flags": []
+        },
+        {
+          "slot": 15,
+          "code": "D15",
+          "teacher": false,
+          "battery": 97,
+          "reportedAt": "2026-12-10T19:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 16,
+          "code": "D16",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:47:35Z",
+          "flags": []
+        },
+        {
+          "slot": 17,
+          "code": "D17",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T17:42:34Z",
+          "flags": []
+        },
+        {
+          "slot": 18,
+          "code": "D18",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:02:35Z",
+          "flags": []
+        },
+        {
+          "slot": 19,
+          "code": "D19",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:22:35Z",
+          "flags": []
+        },
+        {
+          "slot": 20,
+          "code": "D20",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T17:47:34Z",
+          "flags": []
+        },
+        {
+          "slot": 21,
+          "code": "D21",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T19:32:35Z",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "E",
+      "label": "E 車（六年丙班）",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "E01",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:07:35Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "E02",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T01:07:34Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "E03",
+          "teacher": false,
+          "battery": 11,
+          "reportedAt": "2026-10-22T18:51:08Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "E04",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:02:35Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "E05",
+          "teacher": false,
+          "battery": null,
+          "reportedAt": null,
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "E06",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T23:32:35Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "E07",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:12:35Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "E08",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:12:35Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "E09",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T05:52:34Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "E10",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "E11",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:27:34Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "E12",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:47:34Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "E13",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T07:52:35Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "E14",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:22:35Z",
+          "flags": []
+        },
+        {
+          "slot": 15,
+          "code": "E15",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:12:34Z",
+          "flags": []
+        },
+        {
+          "slot": 16,
+          "code": "E16",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:22:35Z",
+          "flags": []
+        },
+        {
+          "slot": 17,
+          "code": "E17",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-09-09T20:22:35Z",
+          "flags": []
+        },
+        {
+          "slot": 18,
+          "code": "E18",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 19,
+          "code": "E19",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:52:34Z",
+          "flags": []
+        },
+        {
+          "slot": 20,
+          "code": "E20",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:12:35Z",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "F",
+      "label": "F 車（四年甲班）",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "F01",
+          "teacher": false,
+          "battery": 66,
+          "reportedAt": "2026-12-11T01:47:34Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "F02",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T02:02:35Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "F03",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:12:35Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "F04",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:12:35Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "F05",
+          "teacher": false,
+          "battery": 93,
+          "reportedAt": "2026-12-10T17:27:36Z",
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "F06",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T08:22:35Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "F07",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:02:34Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "F08",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T01:42:34Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "F09",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:17:34Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "F10",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T18:42:34Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "F11",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T07:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "F12",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:07:40Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "F13",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:32:35Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "F14",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T18:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 15,
+          "code": "F15",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T17:25:59Z",
+          "flags": []
+        },
+        {
+          "slot": 16,
+          "code": "F16",
+          "teacher": false,
+          "battery": 87,
+          "reportedAt": "2026-12-10T15:02:34Z",
+          "flags": []
+        },
+        {
+          "slot": 17,
+          "code": "F17",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T19:02:34Z",
+          "flags": []
+        },
+        {
+          "slot": 18,
+          "code": "F18",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T17:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 19,
+          "code": "F19",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T02:57:35Z",
+          "flags": []
+        },
+        {
+          "slot": 20,
+          "code": "F20",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T02:57:34Z",
+          "flags": []
+        },
+        {
+          "slot": 21,
+          "code": "F21",
+          "teacher": false,
+          "battery": null,
+          "reportedAt": null,
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "G",
+      "label": "G 車（四年乙班）",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "G01",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T16:37:35Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "G02",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T17:42:35Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "G03",
+          "teacher": false,
+          "battery": 39,
+          "reportedAt": "2026-12-11T06:47:35Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "G04",
+          "teacher": false,
+          "battery": 3,
+          "reportedAt": "2026-12-10T16:52:35Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "G05",
+          "teacher": false,
+          "battery": 34,
+          "reportedAt": "2026-12-10T18:02:35Z",
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "G06",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T19:12:35Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "G07",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "G08",
+          "teacher": false,
+          "battery": 19,
+          "reportedAt": "2026-12-10T18:13:46Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "G09",
+          "teacher": false,
+          "battery": 99,
+          "reportedAt": "2026-12-10T18:22:35Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "G10",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T16:12:35Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "G11",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:37:34Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "G12",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:37:35Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "G13",
+          "teacher": false,
+          "battery": 54,
+          "reportedAt": "2026-12-10T16:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "G14",
+          "teacher": false,
+          "battery": 1,
+          "reportedAt": "2026-12-10T18:16:47Z",
+          "flags": []
+        },
+        {
+          "slot": 15,
+          "code": "G15",
+          "teacher": false,
+          "battery": 1,
+          "reportedAt": "2026-12-10T18:21:11Z",
+          "flags": []
+        },
+        {
+          "slot": 16,
+          "code": "G16",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T16:32:35Z",
+          "flags": []
+        },
+        {
+          "slot": 17,
+          "code": "G17",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T17:51:00Z",
+          "flags": []
+        },
+        {
+          "slot": 18,
+          "code": "G18",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:27:35Z",
+          "flags": []
+        },
+        {
+          "slot": 19,
+          "code": "G19",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T16:17:34Z",
+          "flags": []
+        },
+        {
+          "slot": 20,
+          "code": "G20",
+          "teacher": false,
+          "battery": 53,
+          "reportedAt": "2026-12-10T17:42:34Z",
+          "flags": []
+        },
+        {
+          "slot": 21,
+          "code": "G21",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T01:32:35Z",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "H",
+      "label": "H 車（四年丙班）",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "H01",
+          "teacher": false,
+          "battery": 88,
+          "reportedAt": "2026-12-10T18:32:35Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "H02",
+          "teacher": false,
+          "battery": 98,
+          "reportedAt": "2026-12-09T23:07:35Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "H03",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T01:57:35Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "H04",
+          "teacher": false,
+          "battery": 97,
+          "reportedAt": "2026-12-10T10:22:35Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "H05",
+          "teacher": false,
+          "battery": 99,
+          "reportedAt": "2026-12-10T10:17:35Z",
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "H06",
+          "teacher": false,
+          "battery": 82,
+          "reportedAt": "2026-12-10T10:17:35Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "H07",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T20:17:35Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "H08",
+          "teacher": false,
+          "battery": 57,
+          "reportedAt": "2026-12-10T10:37:34Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "H09",
+          "teacher": false,
+          "battery": 52,
+          "reportedAt": "2026-12-10T18:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "H10",
+          "teacher": false,
+          "battery": 28,
+          "reportedAt": "2026-12-10T16:07:34Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "H11",
+          "teacher": false,
+          "battery": 83,
+          "reportedAt": "2026-12-10T11:47:34Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "H12",
+          "teacher": false,
+          "battery": 89,
+          "reportedAt": "2026-12-10T10:37:34Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "H13",
+          "teacher": false,
+          "battery": 84,
+          "reportedAt": "2026-12-10T18:37:35Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "H14",
+          "teacher": false,
+          "battery": 87,
+          "reportedAt": "2026-12-10T10:17:35Z",
+          "flags": []
+        },
+        {
+          "slot": 15,
+          "code": "H15",
+          "teacher": false,
+          "battery": 39,
+          "reportedAt": "2026-12-11T01:27:34Z",
+          "flags": []
+        },
+        {
+          "slot": 16,
+          "code": "H16",
+          "teacher": false,
+          "battery": 59,
+          "reportedAt": "2026-12-11T04:12:35Z",
+          "flags": []
+        },
+        {
+          "slot": 17,
+          "code": "H17",
+          "teacher": false,
+          "battery": 84,
+          "reportedAt": "2026-12-10T19:07:34Z",
+          "flags": []
+        },
+        {
+          "slot": 18,
+          "code": "H18",
+          "teacher": false,
+          "battery": 75,
+          "reportedAt": "2026-12-10T17:42:35Z",
+          "flags": []
+        },
+        {
+          "slot": 19,
+          "code": "H19",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T00:52:35Z",
+          "flags": []
+        },
+        {
+          "slot": 20,
+          "code": "H20",
+          "teacher": false,
+          "battery": 56,
+          "reportedAt": "2026-12-11T01:02:34Z",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "I",
+      "label": "I 車（三年甲班）",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "I01",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:17:35Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "I02",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:52:36Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "I03",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T13:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "I04",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:57:35Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "I05",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:27:34Z",
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "I06",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:37:35Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "I07",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:32:44Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "I08",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-11-17T17:51:53Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "I09",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:27:35Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "I10",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "I11",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T16:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "I12",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T11:02:34Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "I13",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T18:57:35Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "I14",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T19:40:04Z",
+          "flags": []
+        },
+        {
+          "slot": 15,
+          "code": "I15",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T11:32:35Z",
+          "flags": []
+        },
+        {
+          "slot": 16,
+          "code": "I16",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:12:34Z",
+          "flags": []
+        },
+        {
+          "slot": 17,
+          "code": "I17",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T16:37:34Z",
+          "flags": []
+        },
+        {
+          "slot": 18,
+          "code": "I18",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:17:34Z",
+          "flags": []
+        },
+        {
+          "slot": 19,
+          "code": "I19",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:17:35Z",
+          "flags": []
+        },
+        {
+          "slot": 20,
+          "code": "I20",
+          "teacher": false,
+          "battery": 2,
+          "reportedAt": "2026-12-04T10:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 21,
+          "code": "I21",
+          "teacher": false,
+          "battery": 6,
+          "reportedAt": "2026-11-21T19:31:22Z",
+          "flags": []
+        },
+        {
+          "slot": 22,
+          "code": "I22",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-11-03T08:12:28Z",
+          "flags": []
+        },
+        {
+          "slot": 23,
+          "code": "I23",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T10:27:34Z",
+          "flags": []
+        },
+        {
+          "slot": 24,
+          "code": "I24",
+          "teacher": false,
+          "battery": 63,
+          "reportedAt": "2026-12-11T01:52:34Z",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "J",
+      "label": "J 車（三年乙班）",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "J01",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T01:07:35Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "J02",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T01:07:34Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "J03",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T08:57:35Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "J04",
+          "teacher": false,
+          "battery": 87,
+          "reportedAt": "2026-12-11T00:27:34Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "J05",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T12:27:35Z",
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "J06",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T19:02:43Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "J07",
+          "teacher": false,
+          "battery": 92,
+          "reportedAt": "2026-12-10T14:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "J08",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T11:37:35Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "J09",
+          "teacher": false,
+          "battery": 98,
+          "reportedAt": "2026-12-10T12:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "J10",
+          "teacher": false,
+          "battery": 59,
+          "reportedAt": "2026-12-11T00:17:35Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "J11",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T12:02:35Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "J12",
+          "teacher": false,
+          "battery": 87,
+          "reportedAt": "2026-12-10T09:47:34Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "J13",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:22:35Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "J14",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T15:40:50Z",
+          "flags": []
+        },
+        {
+          "slot": 15,
+          "code": "J15",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T12:42:35Z",
+          "flags": []
+        },
+        {
+          "slot": 16,
+          "code": "J16",
+          "teacher": false,
+          "battery": 95,
+          "reportedAt": "2026-12-10T10:37:34Z",
+          "flags": []
+        },
+        {
+          "slot": 17,
+          "code": "J17",
+          "teacher": false,
+          "battery": 78,
+          "reportedAt": "2026-12-10T23:37:34Z",
+          "flags": []
+        },
+        {
+          "slot": 18,
+          "code": "J18",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T23:32:35Z",
+          "flags": []
+        },
+        {
+          "slot": 19,
+          "code": "J19",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:47:35Z",
+          "flags": []
+        },
+        {
+          "slot": 20,
+          "code": "J20",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T12:07:35Z",
+          "flags": []
+        },
+        {
+          "slot": 21,
+          "code": "J21",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T12:42:34Z",
+          "flags": []
+        },
+        {
+          "slot": 22,
+          "code": "J22",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T06:12:35Z",
+          "flags": []
+        },
+        {
+          "slot": 23,
+          "code": "J23",
+          "teacher": false,
+          "battery": 47,
+          "reportedAt": "2026-12-10T17:52:34Z",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "T",
+      "label": "老師機",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "T01-依琦",
+          "teacher": true,
+          "battery": 56,
+          "reportedAt": "2026-12-10T19:02:35Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "T02-麗芳",
+          "teacher": true,
+          "battery": 11,
+          "reportedAt": "2026-09-30T19:00:07Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "T03-佳紋",
+          "teacher": true,
+          "battery": 59,
+          "reportedAt": "2026-12-10T11:07:34Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "T04-哲溢",
+          "teacher": true,
+          "battery": 100,
+          "reportedAt": "2026-12-10T21:22:35Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "T05-麗雪",
+          "teacher": true,
+          "battery": 32,
+          "reportedAt": "2026-12-10T12:23:56Z",
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "T06-志宏",
+          "teacher": true,
+          "battery": 83,
+          "reportedAt": "2026-12-10T23:07:35Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "T07-亮期",
+          "teacher": true,
+          "battery": 100,
+          "reportedAt": "2026-12-11T03:32:34Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "T07-亮期",
+          "teacher": true,
+          "battery": 5,
+          "reportedAt": "2026-10-13T13:32:00Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "T08-陳嘉雄",
+          "teacher": true,
+          "battery": 100,
+          "reportedAt": "2026-12-11T04:57:35Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "T09-瑞秋",
+          "teacher": true,
+          "battery": 94,
+          "reportedAt": "2026-12-11T02:32:35Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "T10-彥綾",
+          "teacher": true,
+          "battery": 100,
+          "reportedAt": "2026-12-10T22:42:34Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "T11-簡依婷",
+          "teacher": true,
+          "battery": 88,
+          "reportedAt": "2026-12-10T17:02:35Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "T12-吳芷陵",
+          "teacher": true,
+          "battery": 9,
+          "reportedAt": "2026-12-07T17:42:34Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "T13-陳品儒",
+          "teacher": true,
+          "battery": 67,
+          "reportedAt": "2026-12-10T21:42:34Z",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "S",
+      "label": "備用機",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "114備01",
+          "teacher": false,
+          "battery": 5,
+          "reportedAt": "2026-12-10T20:22:35Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "114備02",
+          "teacher": false,
+          "battery": 9,
+          "reportedAt": "2026-12-03T00:22:55Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "114備03",
+          "teacher": false,
+          "battery": 3,
+          "reportedAt": "2026-12-06T09:42:35Z",
+          "flags": []
+        },
+        {
+          "slot": 4,
+          "code": "114備04",
+          "teacher": false,
+          "battery": 3,
+          "reportedAt": "2026-12-05T20:11:17Z",
+          "flags": []
+        },
+        {
+          "slot": 5,
+          "code": "114備05",
+          "teacher": false,
+          "battery": 2,
+          "reportedAt": "2026-12-07T06:17:35Z",
+          "flags": []
+        },
+        {
+          "slot": 6,
+          "code": "114備20(尚未有產編)",
+          "teacher": false,
+          "battery": 4,
+          "reportedAt": "2026-11-18T01:28:50Z",
+          "flags": []
+        },
+        {
+          "slot": 7,
+          "code": "115備用",
+          "teacher": false,
+          "battery": 3,
+          "reportedAt": "2026-12-06T01:27:35Z",
+          "flags": []
+        },
+        {
+          "slot": 8,
+          "code": "C-04",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T22:57:34Z",
+          "flags": []
+        },
+        {
+          "slot": 9,
+          "code": "C-05",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T01:32:14Z",
+          "flags": []
+        },
+        {
+          "slot": 10,
+          "code": "C-06",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T22:57:35Z",
+          "flags": []
+        },
+        {
+          "slot": 11,
+          "code": "C-07",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T22:57:40Z",
+          "flags": []
+        },
+        {
+          "slot": 12,
+          "code": "C-08",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T22:57:34Z",
+          "flags": []
+        },
+        {
+          "slot": 13,
+          "code": "C-09",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T22:57:35Z",
+          "flags": []
+        },
+        {
+          "slot": 14,
+          "code": "C-10",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T23:02:36Z",
+          "flags": []
+        },
+        {
+          "slot": 15,
+          "code": "C-11",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T23:02:36Z",
+          "flags": []
+        },
+        {
+          "slot": 16,
+          "code": "C-12",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-11T01:22:34Z",
+          "flags": []
+        },
+        {
+          "slot": 17,
+          "code": "C-13",
+          "teacher": false,
+          "battery": 100,
+          "reportedAt": "2026-12-10T23:02:34Z",
+          "flags": []
+        }
+      ]
+    },
+    {
+      "key": "X",
+      "label": "其他",
+      "devices": [
+        {
+          "slot": 1,
+          "code": "40212",
+          "teacher": false,
+          "battery": 67,
+          "reportedAt": "2025-12-14T21:16:33Z",
+          "flags": []
+        },
+        {
+          "slot": 2,
+          "code": "I17",
+          "teacher": false,
+          "battery": 2,
+          "reportedAt": "2026-11-04T21:46:56Z",
+          "flags": []
+        },
+        {
+          "slot": 3,
+          "code": "特教班學生機",
+          "teacher": false,
+          "battery": 1,
+          "reportedAt": "2026-10-19T18:10:43Z",
+          "flags": []
+        }
+      ]
+    }
+  ],
+  "note": "資料為 Jamf 匯出快照，非即時。"
+}
