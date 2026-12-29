@@ -142,7 +142,7 @@ def iso(t):
 def classify(username: str, name: str):
     """海湖國小分車規則（依 Jamf 裝置名稱；名稱對不到才看使用者名稱）：
     A-01／B-01（A、B 車有橫線）、C01…J01（C–J 車無橫線）、
-    T01-姓名（老師機，連姓名顯示）、114備01 與 C-04 類（備用機；
+    50301 類（503＋座號＝五年丙班，無車號）、T01-姓名（老師機，連姓名顯示）、114備01 與 C-04 類（備用機；
     注意 C-04 有橫線是備用機、不是 C 車正機 C04）。其餘歸「其他」，一台不排除。
     """
     by_prefix = {prefix: (label, kind) for prefix, label, kind in CARTS}
@@ -155,6 +155,9 @@ def classify(username: str, name: str):
         key = (raw or "").strip().upper()
         if not key:
             continue
+        m = re.match(r"^503(\d{2})$", key)                # 50301＝五年丙班座號
+        if m:
+            return hit("503", int(m.group(1)))
         m = re.match(r"^T(\d+)(?:[-_].+)?$", key)          # 老師機 T01-姓名
         if m:
             return hit("T", int(m.group(1)))
