@@ -6,7 +6,7 @@
   const REFRESH_MS = 5 * 60 * 1000;
   // 每 30 分鐘抓一次；保留排程與發布延遲空間，超過 70 分鐘才提醒「可能延遲」
   const STALE_DATA_MIN = 70;
-  const APP_VERSION = '1.11.7'; // 改版時同步改 sw.js、version.json、index.html 的 ?v=
+  const APP_VERSION = '1.11.8'; // 改版時同步改 sw.js、version.json、index.html 的 ?v=
   const FLAG = {
     critical: { t: '電量危險', c: 'var(--crit)' },
     low: { t: '電量偏低', c: 'var(--low)' },
@@ -175,7 +175,7 @@
 
   // 海湖每車淡色底（使用者試用）：整張卡淡色＋深色標題，電量格子維持狀態色
   const CART_TINTS = { A:'#b03a1f', B:'#a35400', C:'#55337a', D:'#2f4ac6', E:'#8e1279', F:'#0b6e8c', G:'#07706e', H:'#345d7a', I:'#1e7a52', J:'#4e7d3a' };
-  const cartTint = (label) => CART_TINTS[(label || '')[0]] || (label === '老師機' ? '#6d4c41' : label === '備用機' ? '#455a64' : '#546e7a');
+  const cartTint = (label) => CART_TINTS[(label || '')[0]] || (label === '五年丙班' ? '#00838f' : label === '老師機' ? '#6d4c41' : label === '備用機' ? '#455a64' : '#546e7a');
 
   function renderCarts() {
     const groups = new Map();
