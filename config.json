@@ -17,7 +17,7 @@
   },
   "utcOffsetHours": 8,
   "historyDays": 14,
-  "_carts說明": "prefix 是海湖車號代號：A、B 車裝置名有橫線（A-01、B-01），C–J 車無橫線（C01…J01），T 老師機（T01-姓名），S 備用機（114備01、C-04 類）。kind：student 列入待檢查與推播，teacher 只顯示（待檢查可勾選包含），spare 只顯示、不列入待檢查推播。",
+  "_carts說明": "prefix 是海湖車號代號：A、B 車裝置名有橫線（A-01、B-01），C–J 車無橫線（C01…J01），T 老師機（T01-姓名），S 備用機（114備01、C-04 類）。kind：student 列入待檢查與推播，teacher 只顯示（待檢查可勾選包含），spare 只顯示、不列入待檢查推播。 50301 類（503＋座號）為五年丙班、無車號。",
   "carts": [
     {
       "prefix": "A",
@@ -27,6 +27,11 @@
     {
       "prefix": "B",
       "label": "B 車（五年乙班）",
+      "kind": "student"
+    },
+    {
+      "prefix": "503",
+      "label": "五年丙班",
       "kind": "student"
     },
     {
